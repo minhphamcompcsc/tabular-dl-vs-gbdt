@@ -178,3 +178,4 @@ Theo mục 4.4 của đề, mọi công cụ AI phải được khai báo trong 
 | --- | --- | --- |
 | Claude (Anthropic) | Dựng khung repo, hợp đồng giao diện, code phần C (metrics, stats, runner, plots, scripts, tests, notebook) | Minh |
 | ChatGPT (OpenAI) | Giải thích giao diện, gợi ý mã cho tải dữ liệu, chia tập, tiền xử lý, GBDT và Optuna, hỗ trợ kiểm thử | Huấn |
+| ChatGPT (OpenAI) | Hỗ trợ phân tích kiến trúc MLP, ResNet và FT-Transformer; sinh mã phần B (mô hình, wrapper); xây dựng test cases, kiểm thử và review code | Thu |
