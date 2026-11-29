@@ -31,6 +31,7 @@ class _NNStub:
         self.params = params
         self.n_params = 0
 
+
     def fit(self, X_tr, y_tr, X_val, y_val):
         raise NotImplementedError(
             f"{type(self).__name__} chưa được cài đặt (owner B)"
@@ -142,7 +143,14 @@ class _BaseNNModel(_NNStub):
             shuffle=True,
             generator=generator,
         )
+    def _make_optimizer(self):
+        """Create the default optimizer for neural networks."""
 
+        return torch.optim.AdamW(
+            self.model.parameters(),
+            lr=self.lr,
+            weight_decay=self.weight_decay,
+        )
     def fit(self, X_tr, y_tr, X_val, y_val):
 
         # 1. Set random seed
@@ -196,11 +204,7 @@ class _BaseNNModel(_NNStub):
             criterion = nn.MSELoss()
 
         # 7. Create optimizer
-        optimizer = torch.optim.AdamW(
-            self.model.parameters(),
-            lr=self.lr,
-            weight_decay=self.weight_decay
-        )
+        optimizer = self._make_optimizer()
 
         # 8. Early stopping variables
         best_loss = float("inf")
