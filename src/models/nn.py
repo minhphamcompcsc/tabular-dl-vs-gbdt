@@ -1,7 +1,10 @@
 """MLP and ResNet for tabular data (PyTorch).
 
 Shared training with AdamW and validation-loss early stopping.
-OWNER: B (Thu). ResNet remains a stub.
+ResNet uses the official rtdl_revisiting_models implementation
+from Gorishniy et al. (NeurIPS 2021).
+
+OWNER: B (Thu).
 """
 from __future__ import annotations
 
@@ -10,7 +13,12 @@ from numbers import Integral, Real
 import numpy as np
 import torch
 from torch import nn
-from torch.utils.data import DataLoader, TensorDataset
+from torch.utils.data import (
+    DataLoader,
+    TensorDataset,
+    RandomSampler,
+    BatchSampler,
+)
 
 
 class _NNStub:
@@ -32,6 +40,46 @@ class _NNStub:
         raise NotImplementedError(
             f"{type(self).__name__} chưa được cài đặt (owner B)"
         )
+
+
+class _MergeSingletonBatchSampler(BatchSampler):
+    """Merge a final singleton batch into the preceding batch.
+
+    This prevents BatchNorm errors without dropping training samples.
+    """
+
+    def __iter__(self):
+
+        previous_batch = None
+
+        for batch in super().__iter__():
+
+            if previous_batch is None:
+                previous_batch = batch
+                continue
+
+            if len(batch) == 1:
+                yield previous_batch + batch
+                previous_batch = None
+            else:
+                yield previous_batch
+                previous_batch = batch
+
+        if previous_batch is not None:
+            yield previous_batch
+
+    def __len__(self):
+
+        n_batches = super().__len__()
+
+        if (
+            not self.drop_last
+            and n_batches > 1
+            and len(self.sampler) % self.batch_size == 1
+        ):
+            return n_batches - 1
+
+        return n_batches
 
 
 class _BaseNNModel(_NNStub):
@@ -83,6 +131,18 @@ class _BaseNNModel(_NNStub):
     def _build_network(self, input_dim):
         raise NotImplementedError("Subclasses must define the network.")
 
+    def _make_train_loader(self, train_dataset):
+
+        generator = torch.Generator()
+        generator.manual_seed(self.seed)
+
+        return DataLoader(
+            train_dataset,
+            batch_size=self.batch_size,
+            shuffle=True,
+            generator=generator,
+        )
+
     def fit(self, X_tr, y_tr, X_val, y_val):
 
         # 1. Set random seed
@@ -111,17 +171,10 @@ class _BaseNNModel(_NNStub):
         ).reshape(-1, 1).to(self.device)
 
         # 3. Create mini-batches
+
         train_dataset = TensorDataset(X_train, y_train)
 
-        generator = torch.Generator()
-        generator.manual_seed(self.seed)
-
-        train_loader = DataLoader(
-            train_dataset,
-            batch_size=self.batch_size,
-            shuffle=True,
-            generator=generator
-        )
+        train_loader = self._make_train_loader(train_dataset)
 
         # 4. Build network
         input_dim = X_train.shape[1]
@@ -282,5 +335,117 @@ class MLPModel(_BaseNNModel):
 
         return nn.Sequential(*layers)
 
-class ResNetModel(_NNStub):
-    pass
+
+class ResNetModel(_BaseNNModel):
+    """Tabular ResNet using the official implementation.
+
+    Reference:
+        Gorishniy et al. (2021).
+        Revisiting Deep Learning Models for Tabular Data.
+
+    Package:
+        rtdl_revisiting_models==0.0.2
+    """
+
+    def __init__(self, task: str, seed: int = 0, **params):
+        super().__init__(task, seed, **params)
+
+        # 1. Architecture hyperparameters
+        self.n_blocks = params.get("n_blocks", 3)
+        self.d_main = params.get("d_main", 128)
+        self.hidden_factor = params.get("hidden_factor", 2)
+
+        self.dropout_first = params.get("dropout_first", 0.1)
+        self.dropout_second = params.get("dropout_second", 0.0)
+
+        # 2. Validate integer hyperparameters
+        for name in ("n_blocks", "d_main"):
+            value = getattr(self, name)
+
+            if (
+                isinstance(value, bool)
+                or not isinstance(value, Integral)
+                or value <= 0
+            ):
+                raise ValueError(
+                    f"{name} must be a positive integer."
+                )
+
+        # 3. Validate hidden factor
+        if (
+            isinstance(self.hidden_factor, bool)
+            or not isinstance(self.hidden_factor, Real)
+            or not np.isfinite(self.hidden_factor)
+            or self.hidden_factor <= 0
+        ):
+            raise ValueError(
+                "hidden_factor must be a positive finite number."
+            )
+
+        if int(self.d_main * self.hidden_factor) < 1:
+            raise ValueError(
+                "Hidden dimension must be at least 1."
+            )
+
+        # 4. Validate dropout probabilities
+        for name in ("dropout_first", "dropout_second"):
+            value = getattr(self, name)
+
+            if (
+                isinstance(value, bool)
+                or not isinstance(value, Real)
+                or not np.isfinite(value)
+                or not 0 <= value < 1
+            ):
+                raise ValueError(
+                    f"{name} must be in [0, 1)."
+                )
+
+        # BatchNorm requires at least two training samples
+        # per mini-batch.
+        if self.batch_size < 2:
+            raise ValueError(
+                "ResNet requires batch_size >= 2."
+            )
+
+    def _build_network(self, input_dim):
+
+        from rtdl_revisiting_models import ResNet
+
+        return ResNet(
+            d_in=input_dim,
+            d_out=1,
+            n_blocks=self.n_blocks,
+            d_block=self.d_main,
+            d_hidden=None,
+            d_hidden_multiplier=self.hidden_factor,
+            dropout1=self.dropout_first,
+            dropout2=self.dropout_second,
+        )
+
+    def _make_train_loader(self, train_dataset):
+
+        if len(train_dataset) < 2:
+            raise ValueError(
+                "ResNet requires at least two training samples."
+            )
+
+        generator = torch.Generator()
+        generator.manual_seed(self.seed)
+
+        sampler = RandomSampler(
+            train_dataset,
+            generator=generator,
+        )
+
+        batch_sampler = _MergeSingletonBatchSampler(
+            sampler=sampler,
+            batch_size=self.batch_size,
+            drop_last=False,
+        )
+
+        return DataLoader(
+            train_dataset,
+            batch_sampler=batch_sampler,
+            generator=generator,
+        )
