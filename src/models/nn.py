@@ -128,6 +128,10 @@ class _BaseNNModel(_NNStub):
         self.model = None
         self.history = []
 
+        # Target standardization statistics for regression
+        self.y_mean = 0.0
+        self.y_std = 1.0
+
 
     def _build_network(self, input_dim):
         raise NotImplementedError("Subclasses must define the network.")
@@ -160,6 +164,24 @@ class _BaseNNModel(_NNStub):
             torch.cuda.manual_seed_all(self.seed)
 
         self.history = []
+
+        # Reset target standardization statistics for each fit
+        self.y_mean = 0.0
+        self.y_std = 1.0
+
+        # Standardize regression targets using training statistics only
+        if self.task == "regression":
+            y_tr = np.asarray(y_tr, dtype=np.float64)
+            y_val = np.asarray(y_val, dtype=np.float64)
+            self.y_mean = float(np.mean(y_tr))
+            self.y_std = float(np.std(y_tr))
+
+            # Avoid division by zero for constant targets
+            if self.y_std < 1e-8:
+                self.y_std = 1.0
+
+            y_tr = (y_tr - self.y_mean) / self.y_std
+            y_val = (y_val - self.y_mean) / self.y_std
 
         # 2. Convert NumPy arrays to tensors
         X_train = torch.as_tensor(
@@ -305,7 +327,13 @@ class _BaseNNModel(_NNStub):
             if self.task == "binary":
                 outputs = torch.sigmoid(outputs)
 
-        return outputs.cpu().numpy().reshape(-1)
+        predictions = outputs.cpu().numpy().reshape(-1)
+
+        # Restore regression predictions to the original target scale
+        if self.task == "regression":
+            predictions = predictions * self.y_std + self.y_mean
+
+        return predictions
 
 
 class MLPModel(_BaseNNModel):

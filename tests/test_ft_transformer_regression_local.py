@@ -191,11 +191,35 @@ def test_ft_transformer_regression():
         device=model.device,
     )
 
+    # Verify target statistics independently from training targets.
+    y_train_float64 = np.asarray(y_train, dtype=np.float64)
+    expected_mean = float(np.mean(y_train_float64))
+    expected_std = float(np.std(y_train_float64))
+    if expected_std < 1e-8:
+        expected_std = 1.0
+
+    np.testing.assert_allclose(model.y_mean, expected_mean)
+    np.testing.assert_allclose(model.y_std, expected_std)
+
+    # The network output and validation loss use standardized targets.
+    y_val_scaled = (
+        np.asarray(y_val, dtype=np.float64) - expected_mean
+    ) / expected_std
+
     y_val_tensor = torch.as_tensor(
-        y_val,
+        y_val_scaled,
         dtype=torch.float32,
         device=model.device,
     ).reshape(-1, 1)
+
+    # Public predict() must return predictions on the original scale.
+    model.model.eval()
+    with torch.no_grad():
+        raw_predictions = model.model(X_val_tensor).cpu().numpy().reshape(-1)
+    expected_predictions = raw_predictions * expected_std + expected_mean
+    np.testing.assert_allclose(
+        model.predict(X_val), expected_predictions, rtol=1e-5, atol=1e-6
+    )
 
     criterion = torch.nn.MSELoss()
 
