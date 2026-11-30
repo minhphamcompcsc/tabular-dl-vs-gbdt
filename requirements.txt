@@ -19,6 +19,12 @@ catboost>=1.2
 optuna>=3.5
 ucimlrepo==0.0.7
 
-# B: neural networks and TabPFN (uncomment when the models are added)
-# torch>=2.1
+# B: Neural networks
+torch>=2.1
+
+# Official ResNet and FT-Transformer implementation
+# Gorishniy et al. (NeurIPS 2021)
+rtdl_revisiting_models==0.0.2
+
+# B: Tabular foundation model (to be enabled later)
 # tabpfn>=2.0

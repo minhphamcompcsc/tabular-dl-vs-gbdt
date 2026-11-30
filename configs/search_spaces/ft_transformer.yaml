@@ -1,0 +1,77 @@
+
+# Hyperparameter search space for FT-Transformer
+#
+# Reference:
+# Gorishniy et al. (NeurIPS 2021).
+# Revisiting Deep Learning Models for Tabular Data.
+# Appendix E.2, Table 13 (Dataset Group A).
+#
+# Search ranges adapted for this assignment.
+
+# ==========================
+# Architecture
+# ==========================
+
+n_blocks:
+  type: int
+  low: 1
+  high: 4
+
+d_block:
+  type: categorical
+  choices: [64, 128, 192, 256]
+
+attention_n_heads:
+  type: categorical
+  choices: [8]
+
+ffn_d_hidden_multiplier:
+  type: float
+  low: 0.6666666666666666
+  high: 2.6666666666666665
+
+# ==========================
+# Regularization
+# ==========================
+
+attention_dropout:
+  type: float
+  low: 0.0
+  high: 0.5
+
+ffn_dropout:
+  type: float
+  low: 0.0
+  high: 0.5
+
+residual_dropout:
+  type: categorical
+  choices: [0.0, 0.1, 0.2]
+
+# ==========================
+# Training
+# ==========================
+
+lr:
+  type: float
+  low: 0.00001
+  high: 0.001
+  log: true
+
+weight_decay:
+  type: float
+  low: 0.000001
+  high: 0.001
+  log: true
+
+batch_size:
+  type: categorical
+  choices: [64, 128, 256]
+
+epochs:
+  type: categorical
+  choices: [100]
+
+patience:
+  type: categorical
+  choices: [10]

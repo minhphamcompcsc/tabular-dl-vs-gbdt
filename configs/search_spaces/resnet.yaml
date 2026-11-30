@@ -1,0 +1,55 @@
+# Hyperparameter search space for Tabular ResNet
+# Architecture based on Gorishniy et al. (NeurIPS 2021).
+# Search ranges adapted for this project.
+
+# Architecture hyperparameters
+
+n_blocks:
+  type: int
+  low: 1
+  high: 4
+
+d_main:
+  type: categorical
+  choices: [64, 128, 256]
+
+hidden_factor:
+  type: categorical
+  choices: [1, 2, 4]
+
+dropout_first:
+  type: float
+  low: 0.0
+  high: 0.5
+
+dropout_second:
+  type: categorical
+  choices: [0.0, 0.1, 0.2]
+
+# Optimization hyperparameters
+
+lr:
+  type: float
+  low: 0.0001
+  high: 0.01
+  log: true
+
+weight_decay:
+  type: float
+  low: 0.000001
+  high: 0.01
+  log: true
+
+batch_size:
+  type: categorical
+  choices: [64, 128, 256]
+
+# Fixed training hyperparameters
+
+epochs:
+  type: categorical
+  choices: [100]
+
+patience:
+  type: categorical
+  choices: [10]

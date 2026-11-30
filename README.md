@@ -11,7 +11,7 @@ Bài tập lớn môn Học máy và Ứng dụng (CO5175). Câu hỏi chính: t
 | Thành viên | Phạm vi | File | Trạng thái |
 | --- | --- | --- | --- |
 | A (Huấn) | Dữ liệu, GBDT, tuning | `src/data.py`, `src/models/gbdt.py`, `src/tune.py`, `configs/datasets.yaml`, `configs/search_spaces/` | Đã triển khai và kiểm thử |
-| B (Thu) | Mạng nơ-ron, TabPFN | `src/models/nn.py`, `src/models/ft_transformer.py`, `src/models/tabpfn_wrapper.py`, `configs/search_spaces/` | Stub, chờ cài đặt |
+| B (Thu) | Mạng nơ-ron, TabPFN | `src/models/nn.py`, `src/models/ft_transformer.py`, `src/models/tabpfn_wrapper.py`, `configs/search_spaces/` | Hiện thực và kiểm thử MLP, ResNet, FT-Transformer; TabPFN tạm hoãn |
 | C (Minh) | Đánh giá, thống kê, script, tài liệu | `src/metrics.py`, `src/stats.py`, `src/plots.py`, `src/runner.py`, `src/models/baseline.py`, `scripts/`, `notebooks/`, `tests/` | Đã có bản đầu |
 
 "Stub" nghĩa là file đã có đúng tên hàm, tên lớp và tham số theo hợp đồng bên dưới, nhưng thân hàm chỉ báo `NotImplementedError`. Người phụ trách chỉ cần thay thân hàm. Khi một mô hình còn là stub, các script tự bỏ qua mô hình đó và in `[skip]`, không bị dừng.
@@ -168,7 +168,7 @@ Chưa dùng mã từ repo công khai. Khi dùng, ghi nguồn ở đầu file và
 
 | File | Nguồn | Phần nhóm sửa đổi |
 | --- | --- | --- |
-| | | |
+| `src/models/nn.py` (ResNet) | [Official RTDL implementation](https://github.com/yandex-research/rtdl-revisiting-models), package `rtdl_revisiting_models==0.0.2`, Gorishniy et al. (NeurIPS 2021). | Xây dựng `ResNetModel` wrapper, tích hợp với interface chung, quy trình huấn luyện, early stopping và xử lý singleton batch cho BatchNorm. |
 
 ## Khai báo công cụ AI
 
@@ -178,3 +178,4 @@ Theo mục 4.4 của đề, mọi công cụ AI phải được khai báo trong 
 | --- | --- | --- |
 | Claude (Anthropic) | Dựng khung repo, hợp đồng giao diện, code phần C (metrics, stats, runner, plots, scripts, tests, notebook) | Minh |
 | ChatGPT (OpenAI) | Giải thích giao diện, gợi ý mã cho tải dữ liệu, chia tập, tiền xử lý, GBDT và Optuna, hỗ trợ kiểm thử | Huấn |
+| ChatGPT (OpenAI) | Hỗ trợ phân tích kiến trúc MLP, ResNet và FT-Transformer; code phần B (mô hình, wrapper); xây dựng test cases, kiểm thử và review code | Thu |
