@@ -9,9 +9,9 @@ split:
   val: 0.2
   test: 0.2
 
-# Tuning budget, the same for every model. TODO: fix after measuring the
-# runtime of one FT-Transformer run on Colab A100 (end of week 2).
-n_trials: 30
+# Shared tuning budget, finalized after the NN pilot on 2026-11-30.
+# Budget ablation uses 5, 15 and this value; baselines remain untuned.
+n_trials: 40
 
 # Shared GBDT patience; monitor validation AUC (binary) or RMSE (regression).
 gbdt_early_stopping_rounds: 50
