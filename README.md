@@ -173,6 +173,7 @@ Chưa dùng mã từ repo công khai. Khi dùng, ghi nguồn ở đầu file và
 | File | Nguồn | Phần nhóm sửa đổi |
 | --- | --- | --- |
 | `src/models/nn.py` (ResNet) | [Official RTDL implementation](https://github.com/yandex-research/rtdl-revisiting-models), package `rtdl_revisiting_models==0.0.2`, Gorishniy et al. (NeurIPS 2021). | Xây dựng `ResNetModel` wrapper, tích hợp với interface chung, quy trình huấn luyện, early stopping và xử lý singleton batch cho BatchNorm. |
+| `src/models/ft_transformer.py`  | [Official RTDL implementation](https://github.com/yandex-research/rtdl-revisiting-models), package `rtdl_revisiting_models==0.0.2`, Gorishniy et al. (NeurIPS 2021). | Xây dựng `FTTransformerModel` wrapper và adapter, tích hợp với interface chung, quy trình huấn luyện, sử dụng các nhóm tham số optimizer của RTDL và tích hợp tuning bằng Optuna. |
 
 ## Khai báo công cụ AI
 
