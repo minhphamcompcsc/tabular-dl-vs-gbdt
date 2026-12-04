@@ -97,7 +97,7 @@ def main(argv=None) -> int:
         by_size = df.assign(dataset=df["dataset"] + " (n=" + df["n_train"].astype(str) + ")")
         t5 = plots.table_main(by_size, metrics=["roc_auc", "rmse"])  # primary metric only
         size_cols = sorted(t5.columns[1:], key=lambda c: (c.split(" (n=")[0], int(c.split("(n=")[1].split(")")[0])))
-        t5 = t5[["Model", *size_cols]]
+        t5 = t5[[t5.columns[0], *size_cols]]  # first column = model name (header is Vietnamese)
         made += plots.save_table(t5, tables, "table5_tabpfn",
                                  "TabPFN (không tuning) so với GBDT đã tuning theo kích thước tập train")
         made += plots.save_figure(plots.fig_size_curve(df), figures, "fig4_tabpfn")
