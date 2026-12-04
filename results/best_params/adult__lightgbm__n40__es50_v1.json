@@ -1,0 +1,6 @@
+{
+  "learning_rate": 0.06819019411955334,
+  "min_child_samples": 12,
+  "n_estimators": 349,
+  "num_leaves": 25
+}

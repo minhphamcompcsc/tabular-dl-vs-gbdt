@@ -1,0 +1,120 @@
+== budget 5 trials ==
+[tune] adult/mlp with 5 trials
+[HAMI-core Msg(8924:140223703893824:libvgpu.c:871)]: Initializing.....
+[I 2026-12-02 12:33:59,435] A new study created in memory with name: no-name-ab71cdc8-18fb-4c54-9bf7-fc45883429bb
+[HAMI-core Msg(8924:140223703893824:libvgpu.c:946)]: Initialized
+[I 2026-12-02 12:34:05,199] Trial 0 finished with value: 0.9106796213208859 and parameters: {'lr': 0.0012520653814999472, 'weight_decay': 0.0007257005721594283, 'dropout': 0.30138168803582194, 'batch_size': 256, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9106796213208859.
+[I 2026-12-02 12:34:12,239] Trial 1 finished with value: 0.910655583667615 and parameters: {'lr': 0.0007501954443620128, 'weight_decay': 0.0036905577292137633, 'dropout': 0.48183138025051464, 'batch_size': 128, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9106796213208859.
+[I 2026-12-02 12:34:15,821] Trial 2 finished with value: 0.9105106092701627 and parameters: {'lr': 0.001368009527972693, 'weight_decay': 0.005039489598671216, 'dropout': 0.03551802909894347, 'batch_size': 256, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9106796213208859.
+[I 2026-12-02 12:34:27,975] Trial 3 finished with value: 0.9099632992534106 and parameters: {'lr': 0.003600091192911611, 'weight_decay': 0.003020289640158668, 'dropout': 0.489309171116382, 'batch_size': 64, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9106796213208859.
+[I 2026-12-02 12:34:45,568] Trial 4 finished with value: 0.9106196567319478 and parameters: {'lr': 0.00017240460099242303, 'weight_decay': 0.00036281404040243816, 'dropout': 0.0716766437045232, 'batch_size': 64, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9106796213208859.
+[done] adult/mlp seed=0 n_train=29304: roc_auc=0.9151, accuracy=0.8637
+[done] adult/mlp seed=1 n_train=29304: roc_auc=0.9168, accuracy=0.8651
+[done] adult/mlp seed=2 n_train=29304: roc_auc=0.9174, accuracy=0.8573
+[done] adult/mlp seed=3 n_train=29304: roc_auc=0.9110, accuracy=0.8580
+[done] adult/mlp seed=4 n_train=29304: roc_auc=0.9123, accuracy=0.8596
+[done] adult/mlp seed=5 n_train=29304: roc_auc=0.9092, accuracy=0.8524
+[done] adult/mlp seed=6 n_train=29304: roc_auc=0.9088, accuracy=0.8513
+[done] adult/mlp seed=7 n_train=29304: roc_auc=0.9121, accuracy=0.8573
+[done] adult/mlp seed=8 n_train=29304: roc_auc=0.9117, accuracy=0.8577
+[done] adult/mlp seed=9 n_train=29304: roc_auc=0.9102, accuracy=0.8578
+[tune] adult/ft_transformer with 5 trials
+[I 2026-12-02 12:35:53,351] A new study created in memory with name: no-name-4e34bfd4-5591-46bc-9130-1968a6c76275
+[I 2026-12-02 12:40:28,597] Trial 0 finished with value: 0.9168940599878492 and parameters: {'n_blocks': 3, 'd_block': 64, 'attention_n_heads': 8, 'ffn_d_hidden_multiplier': 1.958454892799979, 'attention_dropout': 0.21879360563134626, 'ffn_dropout': 0.4458865003910399, 'residual_dropout': 0.0, 'lr': 0.00011423254155608379, 'weight_decay': 5.059803874660435e-05, 'batch_size': 64, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9168940599878492.
+[I 2026-12-02 12:40:42,694] Trial 1 finished with value: 0.9099866747916814 and parameters: {'n_blocks': 1, 'd_block': 256, 'attention_n_heads': 8, 'ffn_d_hidden_multiplier': 2.2649837951001137, 'attention_dropout': 0.23073968112646592, 'ffn_dropout': 0.39026458814322773, 'residual_dropout': 0.1, 'lr': 0.0007750644796341915, 'weight_decay': 3.677434662105213e-05, 'batch_size': 256, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9168940599878492.
+[I 2026-12-02 12:43:37,957] Trial 2 finished with value: 0.9075491415995685 and parameters: {'n_blocks': 2, 'd_block': 192, 'attention_n_heads': 8, 'ffn_d_hidden_multiplier': 1.9005346604161804, 'attention_dropout': 0.4718740392573121, 'ffn_dropout': 0.3409101495517417, 'residual_dropout': 0.2, 'lr': 1.3196262418422203e-05, 'weight_decay': 0.00010006913513545585, 'batch_size': 64, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9168940599878492.
+[I 2026-12-02 12:44:41,432] Trial 3 finished with value: 0.914818502187628 and parameters: {'n_blocks': 2, 'd_block': 256, 'attention_n_heads': 8, 'ffn_d_hidden_multiplier': 0.8707562881627228, 'attention_dropout': 0.10443837804741735, 'ffn_dropout': 0.08065475894249813, 'residual_dropout': 0.0, 'lr': 3.082131641442947e-05, 'weight_decay': 2.9985324349454373e-06, 'batch_size': 128, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9168940599878492.
+[I 2026-12-02 12:46:06,386] Trial 4 finished with value: 0.9098088825203023 and parameters: {'n_blocks': 1, 'd_block': 256, 'attention_n_heads': 8, 'ffn_d_hidden_multiplier': 0.8588634824545928, 'attention_dropout': 0.4882297325066979, 'ffn_dropout': 0.2343256008238508, 'residual_dropout': 0.0, 'lr': 1.1977759384712282e-05, 'weight_decay': 7.053763390632226e-06, 'batch_size': 128, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9168940599878492.
+[done] adult/ft_transformer seed=0 n_train=29304: roc_auc=0.9199, accuracy=0.8650
+[done] adult/ft_transformer seed=1 n_train=29304: roc_auc=0.9172, accuracy=0.8650
+[done] adult/ft_transformer seed=2 n_train=29304: roc_auc=0.9190, accuracy=0.8604
+[done] adult/ft_transformer seed=3 n_train=29304: roc_auc=0.9115, accuracy=0.8594
+[done] adult/ft_transformer seed=4 n_train=29304: roc_auc=0.9138, accuracy=0.8606
+[done] adult/ft_transformer seed=5 n_train=29304: roc_auc=0.9101, accuracy=0.8526
+[done] adult/ft_transformer seed=6 n_train=29304: roc_auc=0.9106, accuracy=0.8525
+[done] adult/ft_transformer seed=7 n_train=29304: roc_auc=0.9153, accuracy=0.8612
+[done] adult/ft_transformer seed=8 n_train=29304: roc_auc=0.9152, accuracy=0.8627
+[done] adult/ft_transformer seed=9 n_train=29304: roc_auc=0.9128, accuracy=0.8581
+== budget 15 trials ==
+[tune] adult/mlp with 15 trials
+[I 2026-12-02 13:08:51,570] A new study created in memory with name: no-name-f8ebe1c9-8baa-4549-a478-ca7f1ffbf221
+[I 2026-12-02 13:08:55,898] Trial 0 finished with value: 0.9106796213208859 and parameters: {'lr': 0.0012520653814999472, 'weight_decay': 0.0007257005721594283, 'dropout': 0.30138168803582194, 'batch_size': 256, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9106796213208859.
+[I 2026-12-02 13:09:03,416] Trial 1 finished with value: 0.910655583667615 and parameters: {'lr': 0.0007501954443620128, 'weight_decay': 0.0036905577292137633, 'dropout': 0.48183138025051464, 'batch_size': 128, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9106796213208859.
+[I 2026-12-02 13:09:07,179] Trial 2 finished with value: 0.9105106092701627 and parameters: {'lr': 0.001368009527972693, 'weight_decay': 0.005039489598671216, 'dropout': 0.03551802909894347, 'batch_size': 256, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9106796213208859.
+[I 2026-12-02 13:09:19,516] Trial 3 finished with value: 0.9099632992534106 and parameters: {'lr': 0.003600091192911611, 'weight_decay': 0.003020289640158668, 'dropout': 0.489309171116382, 'batch_size': 64, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9106796213208859.
+[I 2026-12-02 13:09:37,856] Trial 4 finished with value: 0.9106196567319478 and parameters: {'lr': 0.00017240460099242303, 'weight_decay': 0.00036281404040243816, 'dropout': 0.0716766437045232, 'batch_size': 64, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9106796213208859.
+[I 2026-12-02 13:09:45,901] Trial 5 finished with value: 0.9107798885620152 and parameters: {'lr': 0.0003381514267820292, 'weight_decay': 0.001250071223083626, 'dropout': 0.22807516610827427, 'batch_size': 256, 'epochs': 100, 'patience': 10}. Best is trial 5 with value: 0.9107798885620152.
+[I 2026-12-02 13:09:57,736] Trial 6 finished with value: 0.910539742330175 and parameters: {'lr': 0.0016756813861488488, 'weight_decay': 0.0002935864364395363, 'dropout': 0.4718740392573121, 'batch_size': 64, 'epochs': 100, 'patience': 10}. Best is trial 5 with value: 0.9107798885620152.
+[I 2026-12-02 13:10:08,188] Trial 7 finished with value: 0.9117829927874374 and parameters: {'lr': 0.00248463381689824, 'weight_decay': 1.7414134181586206e-06, 'dropout': 0.33338335772283384, 'batch_size': 64, 'epochs': 100, 'patience': 10}. Best is trial 7 with value: 0.9117829927874374.
+[I 2026-12-02 13:10:16,872] Trial 8 finished with value: 0.9104183161966456 and parameters: {'lr': 0.0004274218324036844, 'weight_decay': 2.849988343697162e-05, 'dropout': 0.2850983852089398, 'batch_size': 128, 'epochs': 100, 'patience': 10}. Best is trial 7 with value: 0.9117829927874374.
+[I 2026-12-02 13:10:32,641] Trial 9 finished with value: 0.9105962236184596 and parameters: {'lr': 0.0002616697456085449, 'weight_decay': 4.418125737902548e-06, 'dropout': 0.3265541627326992, 'batch_size': 128, 'epochs': 100, 'patience': 10}. Best is trial 7 with value: 0.9117829927874374.
+[I 2026-12-02 13:10:42,304] Trial 10 finished with value: 0.9094175437675286 and parameters: {'lr': 0.00890758050221103, 'weight_decay': 0.00021505055763168486, 'dropout': 0.160950884413804, 'batch_size': 64, 'epochs': 100, 'patience': 10}. Best is trial 7 with value: 0.9117829927874374.
+[I 2026-12-02 13:10:52,969] Trial 11 finished with value: 0.9107333102111259 and parameters: {'lr': 0.006484539353269521, 'weight_decay': 1.2049163921696697e-06, 'dropout': 0.35206500096153315, 'batch_size': 64, 'epochs': 100, 'patience': 10}. Best is trial 7 with value: 0.9117829927874374.
+[I 2026-12-02 13:10:56,884] Trial 12 finished with value: 0.9109257841629461 and parameters: {'lr': 0.0014604505009607946, 'weight_decay': 1.8425178539522004e-06, 'dropout': 0.1427360266998977, 'batch_size': 256, 'epochs': 100, 'patience': 10}. Best is trial 7 with value: 0.9117829927874374.
+[I 2026-12-02 13:11:00,596] Trial 13 finished with value: 0.9109664610540502 and parameters: {'lr': 0.0020881270062591134, 'weight_decay': 1.7786975778767848e-06, 'dropout': 0.017830752558093105, 'batch_size': 256, 'epochs': 100, 'patience': 10}. Best is trial 7 with value: 0.9117829927874374.
+[I 2026-12-02 13:11:04,558] Trial 14 finished with value: 0.9105484361880046 and parameters: {'lr': 0.003491333227178959, 'weight_decay': 4.809479659821254e-06, 'dropout': 0.018128720967605205, 'batch_size': 256, 'epochs': 100, 'patience': 10}. Best is trial 7 with value: 0.9117829927874374.
+[done] adult/mlp seed=0 n_train=29304: roc_auc=0.9161, accuracy=0.8626
+[done] adult/mlp seed=1 n_train=29304: roc_auc=0.9151, accuracy=0.8620
+[done] adult/mlp seed=2 n_train=29304: roc_auc=0.9171, accuracy=0.8582
+[done] adult/mlp seed=3 n_train=29304: roc_auc=0.9105, accuracy=0.8586
+[done] adult/mlp seed=4 n_train=29304: roc_auc=0.9112, accuracy=0.8570
+[done] adult/mlp seed=5 n_train=29304: roc_auc=0.9086, accuracy=0.8526
+[done] adult/mlp seed=6 n_train=29304: roc_auc=0.9090, accuracy=0.8524
+[done] adult/mlp seed=7 n_train=29304: roc_auc=0.9120, accuracy=0.8541
+[done] adult/mlp seed=8 n_train=29304: roc_auc=0.9125, accuracy=0.8586
+[done] adult/mlp seed=9 n_train=29304: roc_auc=0.9103, accuracy=0.8558
+[tune] adult/ft_transformer with 15 trials
+[I 2026-12-02 13:13:06,620] A new study created in memory with name: no-name-d0b8ac4e-3c7c-4694-9d32-6f32959b8fa3
+[I 2026-12-02 13:17:47,770] Trial 0 finished with value: 0.9168940599878492 and parameters: {'n_blocks': 3, 'd_block': 64, 'attention_n_heads': 8, 'ffn_d_hidden_multiplier': 1.958454892799979, 'attention_dropout': 0.21879360563134626, 'ffn_dropout': 0.4458865003910399, 'residual_dropout': 0.0, 'lr': 0.00011423254155608379, 'weight_decay': 5.059803874660435e-05, 'batch_size': 64, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9168940599878492.
+[I 2026-12-02 13:18:01,981] Trial 1 finished with value: 0.9099866747916814 and parameters: {'n_blocks': 1, 'd_block': 256, 'attention_n_heads': 8, 'ffn_d_hidden_multiplier': 2.2649837951001137, 'attention_dropout': 0.23073968112646592, 'ffn_dropout': 0.39026458814322773, 'residual_dropout': 0.1, 'lr': 0.0007750644796341915, 'weight_decay': 3.677434662105213e-05, 'batch_size': 256, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9168940599878492.
+[I 2026-12-02 13:20:59,940] Trial 2 finished with value: 0.9075491415995685 and parameters: {'n_blocks': 2, 'd_block': 192, 'attention_n_heads': 8, 'ffn_d_hidden_multiplier': 1.9005346604161804, 'attention_dropout': 0.4718740392573121, 'ffn_dropout': 0.3409101495517417, 'residual_dropout': 0.2, 'lr': 1.3196262418422203e-05, 'weight_decay': 0.00010006913513545585, 'batch_size': 64, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9168940599878492.
+[I 2026-12-02 13:22:03,824] Trial 3 finished with value: 0.914818502187628 and parameters: {'n_blocks': 2, 'd_block': 256, 'attention_n_heads': 8, 'ffn_d_hidden_multiplier': 0.8707562881627228, 'attention_dropout': 0.10443837804741735, 'ffn_dropout': 0.08065475894249813, 'residual_dropout': 0.0, 'lr': 3.082131641442947e-05, 'weight_decay': 2.9985324349454373e-06, 'batch_size': 128, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9168940599878492.
+[I 2026-12-02 13:23:31,427] Trial 4 finished with value: 0.9098088825203023 and parameters: {'n_blocks': 1, 'd_block': 256, 'attention_n_heads': 8, 'ffn_d_hidden_multiplier': 0.8588634824545928, 'attention_dropout': 0.4882297325066979, 'ffn_dropout': 0.2343256008238508, 'residual_dropout': 0.0, 'lr': 1.1977759384712282e-05, 'weight_decay': 7.053763390632226e-06, 'batch_size': 128, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9168940599878492.
+[I 2026-12-02 13:24:54,104] Trial 5 finished with value: 0.9145704105757844 and parameters: {'n_blocks': 2, 'd_block': 192, 'attention_n_heads': 8, 'ffn_d_hidden_multiplier': 1.1974456485455574, 'attention_dropout': 0.26162402673334983, 'ffn_dropout': 0.04697025537922084, 'residual_dropout': 0.1, 'lr': 0.00021618261203953774, 'weight_decay': 2.4853845095261993e-06, 'batch_size': 64, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9168940599878492.
+[I 2026-12-02 13:26:39,214] Trial 6 finished with value: 0.9110573435347408 and parameters: {'n_blocks': 3, 'd_block': 128, 'attention_n_heads': 8, 'ffn_d_hidden_multiplier': 1.2066826130509964, 'attention_dropout': 0.36759701106129744, 'ffn_dropout': 0.4810942725587191, 'residual_dropout': 0.2, 'lr': 0.00013947738988072796, 'weight_decay': 4.66922602955898e-06, 'batch_size': 64, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9168940599878492.
+[I 2026-12-02 13:28:48,338] Trial 7 finished with value: 0.912166040708903 and parameters: {'n_blocks': 3, 'd_block': 256, 'attention_n_heads': 8, 'ffn_d_hidden_multiplier': 1.829212411938384, 'attention_dropout': 0.4408676809274264, 'ffn_dropout': 0.34626579503888294, 'residual_dropout': 0.2, 'lr': 0.00019407982792082253, 'weight_decay': 1.8688099841937907e-05, 'batch_size': 64, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9168940599878492.
+[I 2026-12-02 13:29:55,845] Trial 8 finished with value: 0.9114537489066465 and parameters: {'n_blocks': 3, 'd_block': 128, 'attention_n_heads': 8, 'ffn_d_hidden_multiplier': 1.263231318578728, 'attention_dropout': 0.28498245535063244, 'ffn_dropout': 0.2954363806240866, 'residual_dropout': 0.1, 'lr': 7.291835638201717e-05, 'weight_decay': 0.0004893727555349511, 'batch_size': 256, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9168940599878492.
+[I 2026-12-02 13:30:57,991] Trial 9 finished with value: 0.9118468437035511 and parameters: {'n_blocks': 4, 'd_block': 192, 'attention_n_heads': 8, 'ffn_d_hidden_multiplier': 2.6643606798023995, 'attention_dropout': 0.07472415232899687, 'ffn_dropout': 0.4340630286841071, 'residual_dropout': 0.1, 'lr': 0.0004966111413793923, 'weight_decay': 0.0002642146388997605, 'batch_size': 64, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9168940599878492.
+[I 2026-12-02 13:31:43,965] Trial 10 finished with value: 0.9110341407221223 and parameters: {'n_blocks': 3, 'd_block': 64, 'attention_n_heads': 8, 'ffn_d_hidden_multiplier': 1.8751599461750699, 'attention_dropout': 0.330265711099914, 'ffn_dropout': 0.36770119196432727, 'residual_dropout': 0.0, 'lr': 0.0006929202895480222, 'weight_decay': 4.10799318121149e-05, 'batch_size': 64, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9168940599878492.
+[I 2026-12-02 13:33:10,582] Trial 11 finished with value: 0.9146086693077571 and parameters: {'n_blocks': 3, 'd_block': 256, 'attention_n_heads': 8, 'ffn_d_hidden_multiplier': 1.7589860351992352, 'attention_dropout': 0.14114578509052855, 'ffn_dropout': 0.014373401134852165, 'residual_dropout': 0.0, 'lr': 1.4791620793742719e-05, 'weight_decay': 7.799697146799703e-06, 'batch_size': 128, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9168940599878492.
+[I 2026-12-02 13:34:47,499] Trial 12 finished with value: 0.9147222364241092 and parameters: {'n_blocks': 2, 'd_block': 256, 'attention_n_heads': 8, 'ffn_d_hidden_multiplier': 1.199503399425914, 'attention_dropout': 0.0724522961454834, 'ffn_dropout': 0.22508244325362473, 'residual_dropout': 0.0, 'lr': 1.4807543533334227e-05, 'weight_decay': 1.59856940044224e-06, 'batch_size': 128, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9168940599878492.
+[I 2026-12-02 13:35:22,895] Trial 13 finished with value: 0.9129640044346737 and parameters: {'n_blocks': 2, 'd_block': 256, 'attention_n_heads': 8, 'ffn_d_hidden_multiplier': 2.218793857103219, 'attention_dropout': 0.06411293055888972, 'ffn_dropout': 0.13471458461074234, 'residual_dropout': 0.0, 'lr': 3.255133963405809e-05, 'weight_decay': 3.316092777159723e-05, 'batch_size': 128, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9168940599878492.
+[I 2026-12-02 13:38:13,417] Trial 14 finished with value: 0.9139340892729079 and parameters: {'n_blocks': 3, 'd_block': 64, 'attention_n_heads': 8, 'ffn_d_hidden_multiplier': 2.0478167720116507, 'attention_dropout': 0.141626788218764, 'ffn_dropout': 0.2631116632592806, 'residual_dropout': 0.0, 'lr': 6.193640324958598e-05, 'weight_decay': 6.172086298396681e-06, 'batch_size': 64, 'epochs': 100, 'patience': 10}. Best is trial 0 with value: 0.9168940599878492.
+[done] adult/ft_transformer seed=0 n_train=29304: roc_auc=0.9199, accuracy=0.8650
+[done] adult/ft_transformer seed=1 n_train=29304: roc_auc=0.9172, accuracy=0.8650
+[done] adult/ft_transformer seed=2 n_train=29304: roc_auc=0.9190, accuracy=0.8604
+[done] adult/ft_transformer seed=3 n_train=29304: roc_auc=0.9115, accuracy=0.8594
+[done] adult/ft_transformer seed=4 n_train=29304: roc_auc=0.9138, accuracy=0.8606
+[done] adult/ft_transformer seed=5 n_train=29304: roc_auc=0.9101, accuracy=0.8526
+[done] adult/ft_transformer seed=6 n_train=29304: roc_auc=0.9106, accuracy=0.8525
+[done] adult/ft_transformer seed=7 n_train=29304: roc_auc=0.9153, accuracy=0.8612
+[done] adult/ft_transformer seed=8 n_train=29304: roc_auc=0.9152, accuracy=0.8627
+[done] adult/ft_transformer seed=9 n_train=29304: roc_auc=0.9128, accuracy=0.8581
+== budget 40 trials ==
+[done] adult/mlp seed=0 n_train=29304: roc_auc=0.9161, accuracy=0.8626
+[done] adult/mlp seed=1 n_train=29304: roc_auc=0.9151, accuracy=0.8620
+[done] adult/mlp seed=2 n_train=29304: roc_auc=0.9171, accuracy=0.8582
+[done] adult/mlp seed=3 n_train=29304: roc_auc=0.9105, accuracy=0.8586
+[done] adult/mlp seed=4 n_train=29304: roc_auc=0.9112, accuracy=0.8570
+[done] adult/mlp seed=5 n_train=29304: roc_auc=0.9086, accuracy=0.8526
+[done] adult/mlp seed=6 n_train=29304: roc_auc=0.9090, accuracy=0.8524
+[done] adult/mlp seed=7 n_train=29304: roc_auc=0.9120, accuracy=0.8541
+[done] adult/mlp seed=8 n_train=29304: roc_auc=0.9125, accuracy=0.8586
+[done] adult/mlp seed=9 n_train=29304: roc_auc=0.9103, accuracy=0.8558
+[done] adult/ft_transformer seed=0 n_train=29304: roc_auc=0.9219, accuracy=0.8675
+[done] adult/ft_transformer seed=1 n_train=29304: roc_auc=0.9165, accuracy=0.8621
+[done] adult/ft_transformer seed=2 n_train=29304: roc_auc=0.9203, accuracy=0.8629
+[done] adult/ft_transformer seed=3 n_train=29304: roc_auc=0.9141, accuracy=0.8613
+[done] adult/ft_transformer seed=4 n_train=29304: roc_auc=0.9135, accuracy=0.8614
+[done] adult/ft_transformer seed=5 n_train=29304: roc_auc=0.9108, accuracy=0.8526
+[done] adult/ft_transformer seed=6 n_train=29304: roc_auc=0.9112, accuracy=0.8547
+[done] adult/ft_transformer seed=7 n_train=29304: roc_auc=0.9146, accuracy=0.8588
+[done] adult/ft_transformer seed=8 n_train=29304: roc_auc=0.9134, accuracy=0.8599
+[done] adult/ft_transformer seed=9 n_train=29304: roc_auc=0.9126, accuracy=0.8561
+Wrote 120 rows to /user-data/tabular-dl-vs-gbdt/results/ablation_mlp.csv
+[HAMI-core Msg(8924:140223703893824:multiprocess_memory_limit.c:855)]: Cleanup on exit for PID 8924
+[HAMI-core Msg(8924:140223703893824:multiprocess_memory_limit.c:891)]: Exit cleanup complete for PID 8924
+
+real	117m19.806s
+user	115m6.074s
+sys	2m35.432s

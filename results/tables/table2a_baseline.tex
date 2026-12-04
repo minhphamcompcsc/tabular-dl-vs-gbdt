@@ -1,0 +1,15 @@
+\begin{table}[H]
+\centering
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Mô hình & Adult ROC-AUC & California RMSE & German ROC-AUC \\
+\midrule
+Dummy & 0,5000 $\pm$ 0,0000 & 1,1533 $\pm$ 0,0106 & 0,5000 $\pm$ 0,0000 \\
+Linear/Logistic & 0,9056 $\pm$ 0,0034 & 0,7312 $\pm$ 0,0129 & 0,7723 $\pm$ 0,0337 \\
+XGBoost & \textbf{0,9277 $\pm$ 0,0030} & \textbf{0,4739 $\pm$ 0,0088} & 0,7591 $\pm$ 0,0203 \\
+MLP & 0,9122 $\pm$ 0,0031 & 0,5136 $\pm$ 0,0089 & \textbf{0,7840 $\pm$ 0,0305} \\
+\bottomrule
+\end{tabular}
+\caption{Baseline với tham số mặc định (không tuning), trung bình $\pm$ độ lệch chuẩn qua 10 seed; ROC-AUC cao hơn tốt hơn, RMSE thấp hơn tốt hơn}
+\label{tab:table2a_baseline}
+\end{table}

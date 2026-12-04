@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Mô hình & Adult ROC-AUC & California RMSE & German ROC-AUC \\
+\midrule
+Linear/Logistic & 0,9056 $\pm$ 0,0034 & 0,7312 $\pm$ 0,0129 & 0,7723 $\pm$ 0,0337 \\
+XGBoost & 0,9278 $\pm$ 0,0028 & 0,4589 $\pm$ 0,0072 & 0,7701 $\pm$ 0,0359 \\
+LightGBM & 0,9281 $\pm$ 0,0029 & 0,4523 $\pm$ 0,0077 & 0,7652 $\pm$ 0,0345 \\
+CatBoost & \textbf{0,9284 $\pm$ 0,0031} & \textbf{0,4500 $\pm$ 0,0096} & 0,7665 $\pm$ 0,0471 \\
+MLP & 0,9123 $\pm$ 0,0030 & 0,5152 $\pm$ 0,0115 & \textbf{0,7883 $\pm$ 0,0323} \\
+ResNet & 0,9123 $\pm$ 0,0028 & 0,5459 $\pm$ 0,0192 & 0,7757 $\pm$ 0,0376 \\
+FT-Transformer & 0,9149 $\pm$ 0,0037 & 0,4799 $\pm$ 0,0100 & 0,7722 $\pm$ 0,0390 \\
+\bottomrule
+\end{tabular}
+\caption{Kết quả chính trên tập test, trung bình $\pm$ độ lệch chuẩn qua 10 seed; ROC-AUC cao hơn tốt hơn, RMSE thấp hơn tốt hơn; in đậm là tốt nhất mỗi cột}
+\label{tab:table2_main}
+\end{table}

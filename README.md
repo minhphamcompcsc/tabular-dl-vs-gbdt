@@ -109,7 +109,7 @@ Cấu hình nằm trong `configs/experiment.yaml` (seed, tỉ lệ chia, N, data
 Kết quả trong báo cáo sinh từ đúng các lệnh dưới đây, chạy trên commit ghi trong cột `git_commit` của các file CSV (tag `v1.0`). Mọi lệnh dùng `configs/experiment.yaml` (10 seed, chia 60/20/20, `n_trials: 40`); không cần thêm `--n-trials`.
 
 1. Cài đặt như mục [Cài đặt](#cài-đặt). Máy chạy cần internet vì dữ liệu được tải mỗi lần chạy.
-2. Chạy baseline, GBDT và ablation phần GBDT (CPU, khoảng vài phút đến vài chục phút):
+2. Chạy baseline, GBDT và ablation phần GBDT (CPU; trên máy của nhóm, 4 luồng, mất khoảng 7 phút):
 
    ```bash
    python scripts/run_baseline.py --out results/baseline.csv
@@ -117,7 +117,7 @@ Kết quả trong báo cáo sinh từ đúng các lệnh dưới đây, chạy t
    python scripts/run_ablation_budget.py --models xgboost,catboost --out results/ablation_gbdt.csv
    ```
 
-3. Chạy mạng nơ-ron và ablation phần mạng (GPU; trên máy chủ của nhóm mất khoảng 8 đến 16 giờ):
+3. Chạy mạng nơ-ron và ablation phần mạng (GPU; trên máy chủ của nhóm mất khoảng 5 giờ):
 
    ```bash
    python scripts/run_full.py --models mlp,resnet --out results/full_mlp_resnet.csv

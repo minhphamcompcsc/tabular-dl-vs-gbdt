@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Mô hình & Adult Accuracy & German Accuracy \\
+\midrule
+Linear/Logistic & 0,8520 $\pm$ 0,0041 & 0,7465 $\pm$ 0,0261 \\
+XGBoost & 0,8733 $\pm$ 0,0040 & 0,7340 $\pm$ 0,0254 \\
+LightGBM & 0,8731 $\pm$ 0,0043 & 0,7455 $\pm$ 0,0224 \\
+CatBoost & \textbf{0,8734 $\pm$ 0,0034} & 0,7425 $\pm$ 0,0329 \\
+MLP & 0,8572 $\pm$ 0,0036 & \textbf{0,7525 $\pm$ 0,0236} \\
+ResNet & 0,8569 $\pm$ 0,0034 & 0,7455 $\pm$ 0,0237 \\
+FT-Transformer & 0,8597 $\pm$ 0,0044 & 0,7355 $\pm$ 0,0405 \\
+\bottomrule
+\end{tabular}
+\caption{Accuracy (ngưỡng 0,5) trên tập test, trung bình $\pm$ độ lệch chuẩn qua 10 seed (thước đo phụ)}
+\label{tab:table2b_accuracy}
+\end{table}

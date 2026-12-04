@@ -1,0 +1,121 @@
+[done] adult/dummy seed=0 n_train=29304: roc_auc=0.5000, accuracy=0.7607
+[done] adult/dummy seed=1 n_train=29304: roc_auc=0.5000, accuracy=0.7607
+[done] adult/dummy seed=2 n_train=29304: roc_auc=0.5000, accuracy=0.7607
+[done] adult/dummy seed=3 n_train=29304: roc_auc=0.5000, accuracy=0.7607
+[done] adult/dummy seed=4 n_train=29304: roc_auc=0.5000, accuracy=0.7607
+[done] adult/dummy seed=5 n_train=29304: roc_auc=0.5000, accuracy=0.7607
+[done] adult/dummy seed=6 n_train=29304: roc_auc=0.5000, accuracy=0.7607
+[done] adult/dummy seed=7 n_train=29304: roc_auc=0.5000, accuracy=0.7607
+[done] adult/dummy seed=8 n_train=29304: roc_auc=0.5000, accuracy=0.7607
+[done] adult/dummy seed=9 n_train=29304: roc_auc=0.5000, accuracy=0.7607
+[done] adult/linear seed=0 n_train=29304: roc_auc=0.9091, accuracy=0.8558
+[done] adult/linear seed=1 n_train=29304: roc_auc=0.9098, accuracy=0.8576
+[done] adult/linear seed=2 n_train=29304: roc_auc=0.9114, accuracy=0.8561
+[done] adult/linear seed=3 n_train=29304: roc_auc=0.9031, accuracy=0.8524
+[done] adult/linear seed=4 n_train=29304: roc_auc=0.9047, accuracy=0.8526
+[done] adult/linear seed=5 n_train=29304: roc_auc=0.9006, accuracy=0.8445
+[done] adult/linear seed=6 n_train=29304: roc_auc=0.9031, accuracy=0.8470
+[done] adult/linear seed=7 n_train=29304: roc_auc=0.9053, accuracy=0.8493
+[done] adult/linear seed=8 n_train=29304: roc_auc=0.9038, accuracy=0.8520
+[done] adult/linear seed=9 n_train=29304: roc_auc=0.9048, accuracy=0.8527
+[done] adult/xgboost seed=0 n_train=29304: roc_auc=0.9293, accuracy=0.8770
+[done] adult/xgboost seed=1 n_train=29304: roc_auc=0.9296, accuracy=0.8738
+[done] adult/xgboost seed=2 n_train=29304: roc_auc=0.9330, accuracy=0.8761
+[done] adult/xgboost seed=3 n_train=29304: roc_auc=0.9267, accuracy=0.8752
+[done] adult/xgboost seed=4 n_train=29304: roc_auc=0.9259, accuracy=0.8691
+[done] adult/xgboost seed=5 n_train=29304: roc_auc=0.9229, accuracy=0.8682
+[done] adult/xgboost seed=6 n_train=29304: roc_auc=0.9236, accuracy=0.8658
+[done] adult/xgboost seed=7 n_train=29304: roc_auc=0.9293, accuracy=0.8699
+[done] adult/xgboost seed=8 n_train=29304: roc_auc=0.9289, accuracy=0.8760
+[done] adult/xgboost seed=9 n_train=29304: roc_auc=0.9275, accuracy=0.8735
+[done] adult/mlp seed=0 n_train=29304: roc_auc=0.9153, accuracy=0.8612
+[done] adult/mlp seed=1 n_train=29304: roc_auc=0.9152, accuracy=0.8606
+[done] adult/mlp seed=2 n_train=29304: roc_auc=0.9177, accuracy=0.8589
+[done] adult/mlp seed=3 n_train=29304: roc_auc=0.9110, accuracy=0.8583
+[done] adult/mlp seed=4 n_train=29304: roc_auc=0.9109, accuracy=0.8578
+[done] adult/mlp seed=5 n_train=29304: roc_auc=0.9078, accuracy=0.8517
+[done] adult/mlp seed=6 n_train=29304: roc_auc=0.9087, accuracy=0.8511
+[done] adult/mlp seed=7 n_train=29304: roc_auc=0.9128, accuracy=0.8559
+[done] adult/mlp seed=8 n_train=29304: roc_auc=0.9120, accuracy=0.8567
+[done] adult/mlp seed=9 n_train=29304: roc_auc=0.9101, accuracy=0.8572
+[done] california_housing/dummy seed=0 n_train=12384: rmse=1.1420
+[done] california_housing/dummy seed=1 n_train=12384: rmse=1.1460
+[done] california_housing/dummy seed=2 n_train=12384: rmse=1.1607
+[done] california_housing/dummy seed=3 n_train=12384: rmse=1.1501
+[done] california_housing/dummy seed=4 n_train=12384: rmse=1.1406
+[done] california_housing/dummy seed=5 n_train=12384: rmse=1.1748
+[done] california_housing/dummy seed=6 n_train=12384: rmse=1.1527
+[done] california_housing/dummy seed=7 n_train=12384: rmse=1.1610
+[done] california_housing/dummy seed=8 n_train=12384: rmse=1.1458
+[done] california_housing/dummy seed=9 n_train=12384: rmse=1.1590
+[done] california_housing/linear seed=0 n_train=12384: rmse=0.7297
+[done] california_housing/linear seed=1 n_train=12384: rmse=0.7277
+[done] california_housing/linear seed=2 n_train=12384: rmse=0.7338
+[done] california_housing/linear seed=3 n_train=12384: rmse=0.7318
+[done] california_housing/linear seed=4 n_train=12384: rmse=0.7258
+[done] california_housing/linear seed=5 n_train=12384: rmse=0.7317
+[done] california_housing/linear seed=6 n_train=12384: rmse=0.7336
+[done] california_housing/linear seed=7 n_train=12384: rmse=0.7275
+[done] california_housing/linear seed=8 n_train=12384: rmse=0.7089
+[done] california_housing/linear seed=9 n_train=12384: rmse=0.7617
+[done] california_housing/xgboost seed=0 n_train=12384: rmse=0.4649
+[done] california_housing/xgboost seed=1 n_train=12384: rmse=0.4785
+[done] california_housing/xgboost seed=2 n_train=12384: rmse=0.4805
+[done] california_housing/xgboost seed=3 n_train=12384: rmse=0.4624
+[done] california_housing/xgboost seed=4 n_train=12384: rmse=0.4708
+[done] california_housing/xgboost seed=5 n_train=12384: rmse=0.4713
+[done] california_housing/xgboost seed=6 n_train=12384: rmse=0.4876
+[done] california_housing/xgboost seed=7 n_train=12384: rmse=0.4853
+[done] california_housing/xgboost seed=8 n_train=12384: rmse=0.4724
+[done] california_housing/xgboost seed=9 n_train=12384: rmse=0.4654
+[done] california_housing/mlp seed=0 n_train=12384: rmse=0.5116
+[done] california_housing/mlp seed=1 n_train=12384: rmse=0.5090
+[done] california_housing/mlp seed=2 n_train=12384: rmse=0.5207
+[done] california_housing/mlp seed=3 n_train=12384: rmse=0.4948
+[done] california_housing/mlp seed=4 n_train=12384: rmse=0.5104
+[done] california_housing/mlp seed=5 n_train=12384: rmse=0.5098
+[done] california_housing/mlp seed=6 n_train=12384: rmse=0.5248
+[done] california_housing/mlp seed=7 n_train=12384: rmse=0.5244
+[done] california_housing/mlp seed=8 n_train=12384: rmse=0.5124
+[done] california_housing/mlp seed=9 n_train=12384: rmse=0.5185
+[done] german_credit/dummy seed=0 n_train=600: roc_auc=0.5000, accuracy=0.7000
+[done] german_credit/dummy seed=1 n_train=600: roc_auc=0.5000, accuracy=0.7000
+[done] german_credit/dummy seed=2 n_train=600: roc_auc=0.5000, accuracy=0.7000
+[done] german_credit/dummy seed=3 n_train=600: roc_auc=0.5000, accuracy=0.7000
+[done] german_credit/dummy seed=4 n_train=600: roc_auc=0.5000, accuracy=0.7000
+[done] german_credit/dummy seed=5 n_train=600: roc_auc=0.5000, accuracy=0.7000
+[done] german_credit/dummy seed=6 n_train=600: roc_auc=0.5000, accuracy=0.7000
+[done] german_credit/dummy seed=7 n_train=600: roc_auc=0.5000, accuracy=0.7000
+[done] german_credit/dummy seed=8 n_train=600: roc_auc=0.5000, accuracy=0.7000
+[done] german_credit/dummy seed=9 n_train=600: roc_auc=0.5000, accuracy=0.7000
+[done] german_credit/linear seed=0 n_train=600: roc_auc=0.7831, accuracy=0.7100
+[done] german_credit/linear seed=1 n_train=600: roc_auc=0.8139, accuracy=0.7750
+[done] german_credit/linear seed=2 n_train=600: roc_auc=0.7856, accuracy=0.7550
+[done] german_credit/linear seed=3 n_train=600: roc_auc=0.7730, accuracy=0.7350
+[done] german_credit/linear seed=4 n_train=600: roc_auc=0.7735, accuracy=0.7600
+[done] german_credit/linear seed=5 n_train=600: roc_auc=0.7364, accuracy=0.7150
+[done] german_credit/linear seed=6 n_train=600: roc_auc=0.7855, accuracy=0.7750
+[done] german_credit/linear seed=7 n_train=600: roc_auc=0.7995, accuracy=0.7750
+[done] german_credit/linear seed=8 n_train=600: roc_auc=0.6950, accuracy=0.7150
+[done] german_credit/linear seed=9 n_train=600: roc_auc=0.7780, accuracy=0.7500
+[done] german_credit/xgboost seed=0 n_train=600: roc_auc=0.7555, accuracy=0.7250
+[done] german_credit/xgboost seed=1 n_train=600: roc_auc=0.7519, accuracy=0.7350
+[done] german_credit/xgboost seed=2 n_train=600: roc_auc=0.7670, accuracy=0.7450
+[done] german_credit/xgboost seed=3 n_train=600: roc_auc=0.7412, accuracy=0.7400
+[done] german_credit/xgboost seed=4 n_train=600: roc_auc=0.7660, accuracy=0.7350
+[done] german_credit/xgboost seed=5 n_train=600: roc_auc=0.7225, accuracy=0.7100
+[done] german_credit/xgboost seed=6 n_train=600: roc_auc=0.7864, accuracy=0.7400
+[done] german_credit/xgboost seed=7 n_train=600: roc_auc=0.7608, accuracy=0.7250
+[done] german_credit/xgboost seed=8 n_train=600: roc_auc=0.7488, accuracy=0.7550
+[done] german_credit/xgboost seed=9 n_train=600: roc_auc=0.7911, accuracy=0.7500
+[done] german_credit/mlp seed=0 n_train=600: roc_auc=0.7927, accuracy=0.7500
+[done] german_credit/mlp seed=1 n_train=600: roc_auc=0.8267, accuracy=0.7700
+[done] german_credit/mlp seed=2 n_train=600: roc_auc=0.7677, accuracy=0.7450
+[done] german_credit/mlp seed=3 n_train=600: roc_auc=0.7887, accuracy=0.7400
+[done] german_credit/mlp seed=4 n_train=600: roc_auc=0.7937, accuracy=0.7400
+[done] german_credit/mlp seed=5 n_train=600: roc_auc=0.7565, accuracy=0.7050
+[done] german_credit/mlp seed=6 n_train=600: roc_auc=0.7970, accuracy=0.7700
+[done] german_credit/mlp seed=7 n_train=600: roc_auc=0.8143, accuracy=0.7600
+[done] german_credit/mlp seed=8 n_train=600: roc_auc=0.7186, accuracy=0.7200
+[done] german_credit/mlp seed=9 n_train=600: roc_auc=0.7838, accuracy=0.7550
+Wrote 200 rows to /home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/results/baseline.csv
