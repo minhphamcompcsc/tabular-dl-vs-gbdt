@@ -1,0 +1,799 @@
+[done] adult/linear seed=0 n_train=29304: roc_auc=0.9091, accuracy=0.8558
+[done] adult/linear seed=1 n_train=29304: roc_auc=0.9098, accuracy=0.8576
+[done] adult/linear seed=2 n_train=29304: roc_auc=0.9114, accuracy=0.8561
+[done] adult/linear seed=3 n_train=29304: roc_auc=0.9031, accuracy=0.8524
+[done] adult/linear seed=4 n_train=29304: roc_auc=0.9047, accuracy=0.8526
+[done] adult/linear seed=5 n_train=29304: roc_auc=0.9006, accuracy=0.8445
+[done] adult/linear seed=6 n_train=29304: roc_auc=0.9031, accuracy=0.8470
+[done] adult/linear seed=7 n_train=29304: roc_auc=0.9053, accuracy=0.8493
+[done] adult/linear seed=8 n_train=29304: roc_auc=0.9038, accuracy=0.8520
+[done] adult/linear seed=9 n_train=29304: roc_auc=0.9048, accuracy=0.8527
+[done] california_housing/linear seed=0 n_train=12384: rmse=0.7297
+[done] california_housing/linear seed=1 n_train=12384: rmse=0.7277
+[done] california_housing/linear seed=2 n_train=12384: rmse=0.7338
+[done] california_housing/linear seed=3 n_train=12384: rmse=0.7318
+[done] california_housing/linear seed=4 n_train=12384: rmse=0.7258
+[done] california_housing/linear seed=5 n_train=12384: rmse=0.7317
+[done] california_housing/linear seed=6 n_train=12384: rmse=0.7336
+[done] california_housing/linear seed=7 n_train=12384: rmse=0.7275
+[done] california_housing/linear seed=8 n_train=12384: rmse=0.7089
+[done] california_housing/linear seed=9 n_train=12384: rmse=0.7617
+[done] german_credit/linear seed=0 n_train=600: roc_auc=0.7831, accuracy=0.7100
+[done] german_credit/linear seed=1 n_train=600: roc_auc=0.8139, accuracy=0.7750
+[done] german_credit/linear seed=2 n_train=600: roc_auc=0.7856, accuracy=0.7550
+[done] german_credit/linear seed=3 n_train=600: roc_auc=0.7730, accuracy=0.7350
+[done] german_credit/linear seed=4 n_train=600: roc_auc=0.7735, accuracy=0.7600
+[done] german_credit/linear seed=5 n_train=600: roc_auc=0.7364, accuracy=0.7150
+[done] german_credit/linear seed=6 n_train=600: roc_auc=0.7855, accuracy=0.7750
+[done] german_credit/linear seed=7 n_train=600: roc_auc=0.7995, accuracy=0.7750
+[done] german_credit/linear seed=8 n_train=600: roc_auc=0.6950, accuracy=0.7150
+[done] german_credit/linear seed=9 n_train=600: roc_auc=0.7780, accuracy=0.7500
+[tune] adult/xgboost with 40 trials
+[I 2026-12-03 15:50:28,211] A new study created in memory with name: no-name-fc5b8561-da5e-4a98-8fc0-22d0f95cfeed
+[I 2026-12-03 15:50:28,827] Trial 0 finished with value: 0.9263639453855306 and parameters: {'n_estimators': 320, 'max_depth': 7, 'learning_rate': 0.07768811685516967, 'min_child_weight': 6}. Best is trial 0 with value: 0.9263639453855306.
+[I 2026-12-03 15:50:29,296] Trial 1 finished with value: 0.9255833693754194 and parameters: {'n_estimators': 269, 'max_depth': 6, 'learning_rate': 0.04429649570464297, 'min_child_weight': 9}. Best is trial 0 with value: 0.9263639453855306.
+[I 2026-12-03 15:50:29,700] Trial 2 finished with value: 0.9269538322755615 and parameters: {'n_estimators': 486, 'max_depth': 4, 'learning_rate': 0.1477317633429356, 'min_child_weight': 6}. Best is trial 2 with value: 0.9269538322755615.
+[I 2026-12-03 15:50:30,570] Trial 3 finished with value: 0.9236737145641809 and parameters: {'n_estimators': 327, 'max_depth': 8, 'learning_rate': 0.012732945242475176, 'min_child_weight': 1}. Best is trial 2 with value: 0.9269538322755615.
+[I 2026-12-03 15:50:30,796] Trial 4 finished with value: 0.9266396155265161 and parameters: {'n_estimators': 108, 'max_depth': 7, 'learning_rate': 0.1410690937355148, 'min_child_weight': 9}. Best is trial 2 with value: 0.9269538322755615.
+[I 2026-12-03 15:50:31,378] Trial 5 finished with value: 0.9264379007523006 and parameters: {'n_estimators': 492, 'max_depth': 7, 'learning_rate': 0.048046413497514796, 'min_child_weight': 8}. Best is trial 2 with value: 0.9269538322755615.
+[I 2026-12-03 15:50:31,680] Trial 6 finished with value: 0.914739192325638 and parameters: {'n_estimators': 147, 'max_depth': 6, 'learning_rate': 0.01628359108363256, 'min_child_weight': 10}. Best is trial 2 with value: 0.9269538322755615.
+[I 2026-12-03 15:50:32,127] Trial 7 finished with value: 0.9202207848377276 and parameters: {'n_estimators': 309, 'max_depth': 4, 'learning_rate': 0.024591256383397347, 'min_child_weight': 8}. Best is trial 2 with value: 0.9269538322755615.
+[I 2026-12-03 15:50:32,609] Trial 8 finished with value: 0.9150456076327235 and parameters: {'n_estimators': 282, 'max_depth': 5, 'learning_rate': 0.010659941309425505, 'min_child_weight': 7}. Best is trial 2 with value: 0.9269538322755615.
+[I 2026-12-03 15:50:32,836] Trial 9 finished with value: 0.925545772758447 and parameters: {'n_estimators': 345, 'max_depth': 6, 'learning_rate': 0.247759517096838, 'min_child_weight': 7}. Best is trial 2 with value: 0.9269538322755615.
+[I 2026-12-03 15:50:33,347] Trial 10 finished with value: 0.9235710003763116 and parameters: {'n_estimators': 480, 'max_depth': 2, 'learning_rate': 0.0802973285950149, 'min_child_weight': 3}. Best is trial 2 with value: 0.9269538322755615.
+[I 2026-12-03 15:50:33,662] Trial 11 finished with value: 0.9269404748251211 and parameters: {'n_estimators': 232, 'max_depth': 4, 'learning_rate': 0.1646865343671941, 'min_child_weight': 10}. Best is trial 2 with value: 0.9269538322755615.
+[I 2026-12-03 15:50:33,927] Trial 12 finished with value: 0.9265935553525837 and parameters: {'n_estimators': 268, 'max_depth': 4, 'learning_rate': 0.28655817654244004, 'min_child_weight': 10}. Best is trial 2 with value: 0.9269538322755615.
+[I 2026-12-03 15:50:34,089] Trial 13 finished with value: 0.920789052233619 and parameters: {'n_estimators': 125, 'max_depth': 2, 'learning_rate': 0.21575616990768165, 'min_child_weight': 7}. Best is trial 2 with value: 0.9269538322755615.
+[I 2026-12-03 15:50:34,689] Trial 14 finished with value: 0.927160843969779 and parameters: {'n_estimators': 449, 'max_depth': 5, 'learning_rate': 0.09527570318957561, 'min_child_weight': 10}. Best is trial 14 with value: 0.927160843969779.
+[I 2026-12-03 15:50:35,117] Trial 15 finished with value: 0.9270907749301843 and parameters: {'n_estimators': 421, 'max_depth': 4, 'learning_rate': 0.14191371088240762, 'min_child_weight': 8}. Best is trial 14 with value: 0.927160843969779.
+[I 2026-12-03 15:50:35,668] Trial 16 finished with value: 0.9266459488004318 and parameters: {'n_estimators': 415, 'max_depth': 6, 'learning_rate': 0.06968929840064779, 'min_child_weight': 10}. Best is trial 14 with value: 0.927160843969779.
+[I 2026-12-03 15:50:36,056] Trial 17 finished with value: 0.9266782772850106 and parameters: {'n_estimators': 372, 'max_depth': 6, 'learning_rate': 0.12274311012596291, 'min_child_weight': 8}. Best is trial 14 with value: 0.927160843969779.
+[I 2026-12-03 15:50:36,491] Trial 18 finished with value: 0.9267204223441587 and parameters: {'n_estimators': 406, 'max_depth': 2, 'learning_rate': 0.2093406405815371, 'min_child_weight': 7}. Best is trial 14 with value: 0.927160843969779.
+[I 2026-12-03 15:50:37,030] Trial 19 finished with value: 0.9255992025602086 and parameters: {'n_estimators': 406, 'max_depth': 4, 'learning_rate': 0.04548020334089954, 'min_child_weight': 7}. Best is trial 14 with value: 0.927160843969779.
+[I 2026-12-03 15:50:37,299] Trial 20 finished with value: 0.9259587597929688 and parameters: {'n_estimators': 439, 'max_depth': 8, 'learning_rate': 0.23453905405153114, 'min_child_weight': 10}. Best is trial 14 with value: 0.927160843969779.
+[I 2026-12-03 15:50:37,664] Trial 21 finished with value: 0.9271342442193331 and parameters: {'n_estimators': 367, 'max_depth': 4, 'learning_rate': 0.189003246905789, 'min_child_weight': 8}. Best is trial 14 with value: 0.927160843969779.
+[I 2026-12-03 15:50:38,241] Trial 22 finished with value: 0.9272011178343612 and parameters: {'n_estimators': 457, 'max_depth': 4, 'learning_rate': 0.09479027330686701, 'min_child_weight': 9}. Best is trial 22 with value: 0.9272011178343612.
+[I 2026-12-03 15:50:38,452] Trial 23 finished with value: 0.9264303008236021 and parameters: {'n_estimators': 436, 'max_depth': 4, 'learning_rate': 0.29703314761569355, 'min_child_weight': 9}. Best is trial 22 with value: 0.9272011178343612.
+[I 2026-12-03 15:50:39,058] Trial 24 finished with value: 0.9271142944064985 and parameters: {'n_estimators': 497, 'max_depth': 5, 'learning_rate': 0.06400504342644792, 'min_child_weight': 8}. Best is trial 22 with value: 0.9272011178343612.
+[I 2026-12-03 15:50:39,683] Trial 25 finished with value: 0.9267313904230763 and parameters: {'n_estimators': 434, 'max_depth': 4, 'learning_rate': 0.0648489881894539, 'min_child_weight': 10}. Best is trial 22 with value: 0.9272011178343612.
+[I 2026-12-03 15:50:40,324] Trial 26 finished with value: 0.9263004687083299 and parameters: {'n_estimators': 497, 'max_depth': 4, 'learning_rate': 0.0461239968946148, 'min_child_weight': 6}. Best is trial 22 with value: 0.9272011178343612.
+[I 2026-12-03 15:50:40,819] Trial 27 finished with value: 0.9245048991904004 and parameters: {'n_estimators': 309, 'max_depth': 3, 'learning_rate': 0.0784569180842546, 'min_child_weight': 7}. Best is trial 22 with value: 0.9272011178343612.
+[I 2026-12-03 15:50:41,184] Trial 28 finished with value: 0.9270566904014743 and parameters: {'n_estimators': 317, 'max_depth': 4, 'learning_rate': 0.14502959477607127, 'min_child_weight': 7}. Best is trial 22 with value: 0.9272011178343612.
+[I 2026-12-03 15:50:41,673] Trial 29 finished with value: 0.9263035489824616 and parameters: {'n_estimators': 423, 'max_depth': 3, 'learning_rate': 0.0920082566720757, 'min_child_weight': 9}. Best is trial 22 with value: 0.9272011178343612.
+[I 2026-12-03 15:50:41,982] Trial 30 finished with value: 0.9260825177228035 and parameters: {'n_estimators': 447, 'max_depth': 7, 'learning_rate': 0.11877721281218385, 'min_child_weight': 10}. Best is trial 22 with value: 0.9272011178343612.
+[I 2026-12-03 15:50:42,581] Trial 31 finished with value: 0.9272995138809242 and parameters: {'n_estimators': 458, 'max_depth': 5, 'learning_rate': 0.06394434130590464, 'min_child_weight': 8}. Best is trial 31 with value: 0.9272995138809242.
+[I 2026-12-03 15:50:43,149] Trial 32 finished with value: 0.9272844579615702 and parameters: {'n_estimators': 389, 'max_depth': 5, 'learning_rate': 0.059270297837533105, 'min_child_weight': 8}. Best is trial 31 with value: 0.9272995138809242.
+[I 2026-12-03 15:50:43,835] Trial 33 finished with value: 0.9265430618869104 and parameters: {'n_estimators': 473, 'max_depth': 5, 'learning_rate': 0.03856134285138786, 'min_child_weight': 10}. Best is trial 31 with value: 0.9272995138809242.
+[I 2026-12-03 15:50:44,316] Trial 34 finished with value: 0.9266319292349912 and parameters: {'n_estimators': 381, 'max_depth': 4, 'learning_rate': 0.08965710199116052, 'min_child_weight': 10}. Best is trial 31 with value: 0.9272995138809242.
+[I 2026-12-03 15:50:44,885] Trial 35 finished with value: 0.9273354120289828 and parameters: {'n_estimators': 403, 'max_depth': 5, 'learning_rate': 0.06844680803407545, 'min_child_weight': 7}. Best is trial 35 with value: 0.9273354120289828.
+[I 2026-12-03 15:50:45,560] Trial 36 finished with value: 0.9268115063381103 and parameters: {'n_estimators': 444, 'max_depth': 6, 'learning_rate': 0.08433156679224471, 'min_child_weight': 7}. Best is trial 35 with value: 0.9273354120289828.
+[I 2026-12-03 15:50:46,288] Trial 37 finished with value: 0.9267287131754667 and parameters: {'n_estimators': 345, 'max_depth': 5, 'learning_rate': 0.050535657493235624, 'min_child_weight': 8}. Best is trial 35 with value: 0.9273354120289828.
+[I 2026-12-03 15:50:46,845] Trial 38 finished with value: 0.926840495460079 and parameters: {'n_estimators': 429, 'max_depth': 4, 'learning_rate': 0.06482882880136145, 'min_child_weight': 8}. Best is trial 35 with value: 0.9273354120289828.
+[I 2026-12-03 15:50:47,310] Trial 39 finished with value: 0.9271734241547843 and parameters: {'n_estimators': 364, 'max_depth': 4, 'learning_rate': 0.09198973956128635, 'min_child_weight': 7}. Best is trial 35 with value: 0.9273354120289828.
+[done] adult/xgboost seed=0 n_train=29304: roc_auc=0.9302, accuracy=0.8795
+[done] adult/xgboost seed=1 n_train=29304: roc_auc=0.9292, accuracy=0.8750
+[done] adult/xgboost seed=2 n_train=29304: roc_auc=0.9334, accuracy=0.8777
+[done] adult/xgboost seed=3 n_train=29304: roc_auc=0.9279, accuracy=0.8748
+[done] adult/xgboost seed=4 n_train=29304: roc_auc=0.9263, accuracy=0.8724
+[done] adult/xgboost seed=5 n_train=29304: roc_auc=0.9235, accuracy=0.8679
+[done] adult/xgboost seed=6 n_train=29304: roc_auc=0.9246, accuracy=0.8667
+[done] adult/xgboost seed=7 n_train=29304: roc_auc=0.9289, accuracy=0.8707
+[done] adult/xgboost seed=8 n_train=29304: roc_auc=0.9268, accuracy=0.8748
+[done] adult/xgboost seed=9 n_train=29304: roc_auc=0.9276, accuracy=0.8730
+[tune] adult/lightgbm with 40 trials
+[I 2026-12-03 15:51:00,948] A new study created in memory with name: no-name-04756168-d838-46e6-b6f3-cb57584765a4
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:01,262] Trial 0 finished with value: 0.9271552591736898 and parameters: {'n_estimators': 320, 'num_leaves': 48, 'learning_rate': 0.07768811685516967, 'min_child_samples': 30}. Best is trial 0 with value: 0.9271552591736898.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:01,700] Trial 1 finished with value: 0.927361004213124 and parameters: {'n_estimators': 269, 'num_leaves': 44, 'learning_rate': 0.04429649570464297, 'min_child_samples': 46}. Best is trial 1 with value: 0.927361004213124.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:01,873] Trial 2 finished with value: 0.9276373652567187 and parameters: {'n_estimators': 486, 'num_leaves': 29, 'learning_rate': 0.1477317633429356, 'min_child_samples': 29}. Best is trial 2 with value: 0.9276373652567187.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:02,636] Trial 3 finished with value: 0.9263176836983373 and parameters: {'n_estimators': 327, 'num_leaves': 60, 'learning_rate': 0.012732945242475176, 'min_child_samples': 9}. Best is trial 2 with value: 0.9276373652567187.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:02,794] Trial 4 finished with value: 0.926562407159962 and parameters: {'n_estimators': 108, 'num_leaves': 55, 'learning_rate': 0.1410690937355148, 'min_child_samples': 45}. Best is trial 2 with value: 0.9276373652567187.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:03,167] Trial 5 finished with value: 0.9275467418645067 and parameters: {'n_estimators': 492, 'num_leaves': 53, 'learning_rate': 0.048046413497514796, 'min_child_samples': 40}. Best is trial 2 with value: 0.9276373652567187.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:03,446] Trial 6 finished with value: 0.9208765665640907 and parameters: {'n_estimators': 147, 'num_leaves': 44, 'learning_rate': 0.01628359108363256, 'min_child_samples': 48}. Best is trial 2 with value: 0.9276373652567187.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:03,893] Trial 7 finished with value: 0.9275509448553779 and parameters: {'n_estimators': 309, 'num_leaves': 31, 'learning_rate': 0.024591256383397347, 'min_child_samples': 40}. Best is trial 2 with value: 0.9276373652567187.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:04,365] Trial 8 finished with value: 0.922299710788168 and parameters: {'n_estimators': 282, 'num_leaves': 40, 'learning_rate': 0.010659941309425505, 'min_child_samples': 33}. Best is trial 2 with value: 0.9276373652567187.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:04,485] Trial 9 finished with value: 0.92675024630678 and parameters: {'n_estimators': 345, 'num_leaves': 43, 'learning_rate': 0.247759517096838, 'min_child_samples': 36}. Best is trial 2 with value: 0.9276373652567187.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:04,910] Trial 10 finished with value: 0.9278804766122558 and parameters: {'n_estimators': 470, 'num_leaves': 25, 'learning_rate': 0.04458914371755918, 'min_child_samples': 22}. Best is trial 10 with value: 0.9278804766122558.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:05,158] Trial 11 finished with value: 0.9280468689905867 and parameters: {'n_estimators': 499, 'num_leaves': 17, 'learning_rate': 0.08690434456184526, 'min_child_samples': 24}. Best is trial 11 with value: 0.9280468689905867.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:05,563] Trial 12 finished with value: 0.9282690229669845 and parameters: {'n_estimators': 441, 'num_leaves': 13, 'learning_rate': 0.07864032445154394, 'min_child_samples': 15}. Best is trial 12 with value: 0.9282690229669845.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:05,729] Trial 13 finished with value: 0.9267393070154712 and parameters: {'n_estimators': 429, 'num_leaves': 18, 'learning_rate': 0.1750138357512793, 'min_child_samples': 5}. Best is trial 12 with value: 0.9282690229669845.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:06,005] Trial 14 finished with value: 0.9276061594888796 and parameters: {'n_estimators': 498, 'num_leaves': 9, 'learning_rate': 0.10302556834964173, 'min_child_samples': 29}. Best is trial 12 with value: 0.9282690229669845.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:06,354] Trial 15 finished with value: 0.9282420777652342 and parameters: {'n_estimators': 387, 'num_leaves': 13, 'learning_rate': 0.06504645929759521, 'min_child_samples': 17}. Best is trial 12 with value: 0.9282690229669845.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:06,619] Trial 16 finished with value: 0.9267959898170168 and parameters: {'n_estimators': 294, 'num_leaves': 11, 'learning_rate': 0.06438278114738076, 'min_child_samples': 18}. Best is trial 12 with value: 0.9282690229669845.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:06,805] Trial 17 finished with value: 0.9275560402621192 and parameters: {'n_estimators': 341, 'num_leaves': 11, 'learning_rate': 0.15353915317136022, 'min_child_samples': 18}. Best is trial 12 with value: 0.9282690229669845.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:07,134] Trial 18 finished with value: 0.9284210791161791 and parameters: {'n_estimators': 354, 'num_leaves': 25, 'learning_rate': 0.07103495123537391, 'min_child_samples': 17}. Best is trial 18 with value: 0.9284210791161791.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:07,471] Trial 19 finished with value: 0.9281087335616998 and parameters: {'n_estimators': 328, 'num_leaves': 34, 'learning_rate': 0.06079401572170022, 'min_child_samples': 15}. Best is trial 18 with value: 0.9284210791161791.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:07,678] Trial 20 finished with value: 0.9270477950303835 and parameters: {'n_estimators': 396, 'num_leaves': 14, 'learning_rate': 0.12802954308069214, 'min_child_samples': 30}. Best is trial 18 with value: 0.9284210791161791.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:07,960] Trial 21 finished with value: 0.9280802914042964 and parameters: {'n_estimators': 412, 'num_leaves': 22, 'learning_rate': 0.06998576629834215, 'min_child_samples': 15}. Best is trial 18 with value: 0.9284210791161791.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:08,077] Trial 22 finished with value: 0.9273569451602963 and parameters: {'n_estimators': 492, 'num_leaves': 28, 'learning_rate': 0.19279373110107972, 'min_child_samples': 19}. Best is trial 18 with value: 0.9284210791161791.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:08,365] Trial 23 finished with value: 0.9281759526280323 and parameters: {'n_estimators': 385, 'num_leaves': 10, 'learning_rate': 0.09169570616406597, 'min_child_samples': 14}. Best is trial 18 with value: 0.9284210791161791.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:08,740] Trial 24 finished with value: 0.9272877685365717 and parameters: {'n_estimators': 444, 'num_leaves': 12, 'learning_rate': 0.04437337507294967, 'min_child_samples': 7}. Best is trial 18 with value: 0.9284210791161791.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:08,874] Trial 25 finished with value: 0.9272655157150405 and parameters: {'n_estimators': 444, 'num_leaves': 13, 'learning_rate': 0.23558196794141648, 'min_child_samples': 13}. Best is trial 18 with value: 0.9284210791161791.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:09,260] Trial 26 finished with value: 0.9266936498680607 and parameters: {'n_estimators': 421, 'num_leaves': 13, 'learning_rate': 0.035879207530729124, 'min_child_samples': 21}. Best is trial 18 with value: 0.9284210791161791.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:09,455] Trial 27 finished with value: 0.9277878668750429 and parameters: {'n_estimators': 444, 'num_leaves': 26, 'learning_rate': 0.1346241071583999, 'min_child_samples': 13}. Best is trial 18 with value: 0.9284210791161791.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:09,724] Trial 28 finished with value: 0.9283956020824726 and parameters: {'n_estimators': 467, 'num_leaves': 33, 'learning_rate': 0.08274391334760751, 'min_child_samples': 14}. Best is trial 18 with value: 0.9284210791161791.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:09,973] Trial 29 finished with value: 0.9279070187874843 and parameters: {'n_estimators': 497, 'num_leaves': 32, 'learning_rate': 0.08125084217978461, 'min_child_samples': 10}. Best is trial 18 with value: 0.9284210791161791.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:10,191] Trial 30 finished with value: 0.9281258909764893 and parameters: {'n_estimators': 385, 'num_leaves': 20, 'learning_rate': 0.10295871717018541, 'min_child_samples': 10}. Best is trial 18 with value: 0.9284210791161791.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:10,412] Trial 31 finished with value: 0.9277276144100175 and parameters: {'n_estimators': 442, 'num_leaves': 40, 'learning_rate': 0.10997994242248654, 'min_child_samples': 16}. Best is trial 18 with value: 0.9284210791161791.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:10,610] Trial 32 finished with value: 0.9284636272018489 and parameters: {'n_estimators': 384, 'num_leaves': 31, 'learning_rate': 0.10279554680922297, 'min_child_samples': 14}. Best is trial 32 with value: 0.9284636272018489.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:10,893] Trial 33 finished with value: 0.9279909634544763 and parameters: {'n_estimators': 412, 'num_leaves': 25, 'learning_rate': 0.09188723113009054, 'min_child_samples': 21}. Best is trial 32 with value: 0.9284636272018489.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:11,194] Trial 34 finished with value: 0.9285055707477362 and parameters: {'n_estimators': 343, 'num_leaves': 36, 'learning_rate': 0.07744365730774798, 'min_child_samples': 8}. Best is trial 34 with value: 0.9285055707477362.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:11,469] Trial 35 finished with value: 0.9282925424432987 and parameters: {'n_estimators': 297, 'num_leaves': 39, 'learning_rate': 0.08890002680738913, 'min_child_samples': 9}. Best is trial 34 with value: 0.9285055707477362.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:11,645] Trial 36 finished with value: 0.9279281776798844 and parameters: {'n_estimators': 360, 'num_leaves': 34, 'learning_rate': 0.1419292385039336, 'min_child_samples': 13}. Best is trial 34 with value: 0.9285055707477362.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:11,991] Trial 37 finished with value: 0.9288673446263669 and parameters: {'n_estimators': 349, 'num_leaves': 25, 'learning_rate': 0.06819019411955334, 'min_child_samples': 12}. Best is trial 37 with value: 0.9288673446263669.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:12,320] Trial 38 finished with value: 0.9286010016706026 and parameters: {'n_estimators': 332, 'num_leaves': 25, 'learning_rate': 0.07270381844390233, 'min_child_samples': 19}. Best is trial 37 with value: 0.9288673446263669.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:51:12,551] Trial 39 finished with value: 0.928800643736991 and parameters: {'n_estimators': 349, 'num_leaves': 28, 'learning_rate': 0.08736621749806651, 'min_child_samples': 10}. Best is trial 37 with value: 0.9288673446263669.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] adult/lightgbm seed=0 n_train=29304: roc_auc=0.9308, accuracy=0.8787
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] adult/lightgbm seed=1 n_train=29304: roc_auc=0.9304, accuracy=0.8771
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] adult/lightgbm seed=2 n_train=29304: roc_auc=0.9326, accuracy=0.8752
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] adult/lightgbm seed=3 n_train=29304: roc_auc=0.9279, accuracy=0.8752
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] adult/lightgbm seed=4 n_train=29304: roc_auc=0.9269, accuracy=0.8749
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] adult/lightgbm seed=5 n_train=29304: roc_auc=0.9231, accuracy=0.8670
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] adult/lightgbm seed=6 n_train=29304: roc_auc=0.9243, accuracy=0.8657
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] adult/lightgbm seed=7 n_train=29304: roc_auc=0.9288, accuracy=0.8705
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] adult/lightgbm seed=8 n_train=29304: roc_auc=0.9285, accuracy=0.8751
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] adult/lightgbm seed=9 n_train=29304: roc_auc=0.9279, accuracy=0.8714
+[tune] adult/catboost with 40 trials
+[I 2026-12-03 15:51:24,787] A new study created in memory with name: no-name-118132e9-a1e3-4238-85ad-7bbb74a0ebf9
+[I 2026-12-03 15:51:25,815] Trial 0 finished with value: 0.926487933616235 and parameters: {'iterations': 320, 'depth': 7, 'learning_rate': 0.07768811685516967, 'l2_leaf_reg': 1.2296071107325712}. Best is trial 0 with value: 0.926487933616235.
+[I 2026-12-03 15:51:26,495] Trial 1 finished with value: 0.9235218023530299 and parameters: {'iterations': 269, 'depth': 6, 'learning_rate': 0.04429649570464297, 'l2_leaf_reg': 6.074996073425697}. Best is trial 0 with value: 0.926487933616235.
+[I 2026-12-03 15:51:27,136] Trial 2 finished with value: 0.9268713845642222 and parameters: {'iterations': 486, 'depth': 5, 'learning_rate': 0.1477317633429356, 'l2_leaf_reg': 1.1423254155608376}. Best is trial 2 with value: 0.9268713845642222.
+[I 2026-12-03 15:51:28,223] Trial 3 finished with value: 0.9195935604192029 and parameters: {'iterations': 327, 'depth': 8, 'learning_rate': 0.012732945242475176, 'l2_leaf_reg': 0.1493683554419846}. Best is trial 2 with value: 0.9268713845642222.
+[I 2026-12-03 15:51:28,548] Trial 4 finished with value: 0.9257326331265693 and parameters: {'iterations': 108, 'depth': 7, 'learning_rate': 0.1410690937355148, 'l2_leaf_reg': 5.49571618641162}. Best is trial 2 with value: 0.9268713845642222.
+[I 2026-12-03 15:51:29,886] Trial 5 finished with value: 0.9266613789586994 and parameters: {'iterations': 492, 'depth': 7, 'learning_rate': 0.048046413497514796, 'l2_leaf_reg': 3.639639356786391}. Best is trial 2 with value: 0.9268713845642222.
+[I 2026-12-03 15:51:30,267] Trial 6 finished with value: 0.9110607404725682 and parameters: {'iterations': 147, 'depth': 6, 'learning_rate': 0.01628359108363256, 'l2_leaf_reg': 7.750644796341918}. Best is trial 2 with value: 0.9268713845642222.
+[I 2026-12-03 15:51:30,956] Trial 7 finished with value: 0.9185598837533331 and parameters: {'iterations': 309, 'depth': 5, 'learning_rate': 0.024591256383397347, 'l2_leaf_reg': 3.535634629148812}. Best is trial 2 with value: 0.9268713845642222.
+[I 2026-12-03 15:51:31,654] Trial 8 finished with value: 0.9138621778263559 and parameters: {'iterations': 282, 'depth': 6, 'learning_rate': 0.010659941309425505, 'l2_leaf_reg': 1.7189806743319385}. Best is trial 2 with value: 0.9268713845642222.
+[I 2026-12-03 15:51:32,138] Trial 9 finished with value: 0.9262126665017713 and parameters: {'iterations': 345, 'depth': 6, 'learning_rate': 0.247759517096838, 'l2_leaf_reg': 2.3101522250182382}. Best is trial 2 with value: 0.9268713845642222.
+[I 2026-12-03 15:51:32,658] Trial 10 finished with value: 0.9265089197829829 and parameters: {'iterations': 492, 'depth': 4, 'learning_rate': 0.20879207020738577, 'l2_leaf_reg': 0.44151431095905186}. Best is trial 2 with value: 0.9268713845642222.
+[I 2026-12-03 15:51:34,031] Trial 11 finished with value: 0.926709857291763 and parameters: {'iterations': 492, 'depth': 7, 'learning_rate': 0.05237698078351936, 'l2_leaf_reg': 3.0041607290889396}. Best is trial 2 with value: 0.9268713845642222.
+[I 2026-12-03 15:51:35,133] Trial 12 finished with value: 0.9269420005683825 and parameters: {'iterations': 497, 'depth': 5, 'learning_rate': 0.05537612337932675, 'l2_leaf_reg': 0.4453137298680969}. Best is trial 12 with value: 0.9269420005683825.
+[I 2026-12-03 15:51:36,234] Trial 13 finished with value: 0.9254615114277596 and parameters: {'iterations': 499, 'depth': 5, 'learning_rate': 0.029325255027155817, 'l2_leaf_reg': 0.3433772551480546}. Best is trial 12 with value: 0.9269420005683825.
+[I 2026-12-03 15:51:37,179] Trial 14 finished with value: 0.9274823151962186 and parameters: {'iterations': 390, 'depth': 5, 'learning_rate': 0.08012691592449865, 'l2_leaf_reg': 0.40393183526510396}. Best is trial 14 with value: 0.9274823151962186.
+[I 2026-12-03 15:51:38,029] Trial 15 finished with value: 0.9249186922779656 and parameters: {'iterations': 363, 'depth': 5, 'learning_rate': 0.040798550282036244, 'l2_leaf_reg': 0.37177022030871437}. Best is trial 14 with value: 0.9274823151962186.
+[I 2026-12-03 15:51:38,806] Trial 16 finished with value: 0.9156904212801689 and parameters: {'iterations': 414, 'depth': 3, 'learning_rate': 0.0249293895556292, 'l2_leaf_reg': 0.917296692571074}. Best is trial 14 with value: 0.9274823151962186.
+[I 2026-12-03 15:51:39,584] Trial 17 finished with value: 0.9274043007766206 and parameters: {'iterations': 370, 'depth': 4, 'learning_rate': 0.11519984957319895, 'l2_leaf_reg': 0.29368166540981355}. Best is trial 14 with value: 0.9274823151962186.
+[I 2026-12-03 15:51:40,144] Trial 18 finished with value: 0.9263581590761802 and parameters: {'iterations': 322, 'depth': 4, 'learning_rate': 0.1150089629453675, 'l2_leaf_reg': 0.2494149410256401}. Best is trial 14 with value: 0.9274823151962186.
+[I 2026-12-03 15:51:40,970] Trial 19 finished with value: 0.9268885995542298 and parameters: {'iterations': 403, 'depth': 4, 'learning_rate': 0.1055406653472405, 'l2_leaf_reg': 0.15621637248956735}. Best is trial 14 with value: 0.9274823151962186.
+[I 2026-12-03 15:51:41,700] Trial 20 finished with value: 0.9252748237852897 and parameters: {'iterations': 381, 'depth': 3, 'learning_rate': 0.08881337676017416, 'l2_leaf_reg': 0.9002867083300793}. Best is trial 14 with value: 0.9274823151962186.
+[I 2026-12-03 15:51:42,266] Trial 21 finished with value: 0.9255423182454021 and parameters: {'iterations': 246, 'depth': 5, 'learning_rate': 0.07351095616037942, 'l2_leaf_reg': 0.6013008672785651}. Best is trial 14 with value: 0.9274823151962186.
+[I 2026-12-03 15:51:42,627] Trial 22 finished with value: 0.9265293589851654 and parameters: {'iterations': 364, 'depth': 5, 'learning_rate': 0.29793832847669793, 'l2_leaf_reg': 0.3814185962153619}. Best is trial 14 with value: 0.9274823151962186.
+[I 2026-12-03 15:51:43,593] Trial 23 finished with value: 0.9269569989125193 and parameters: {'iterations': 442, 'depth': 6, 'learning_rate': 0.06518179386446986, 'l2_leaf_reg': 0.7029195641675209}. Best is trial 14 with value: 0.9274823151962186.
+[I 2026-12-03 15:51:44,344] Trial 24 finished with value: 0.9254661174451526 and parameters: {'iterations': 360, 'depth': 4, 'learning_rate': 0.05298460819492681, 'l2_leaf_reg': 0.20133223590933763}. Best is trial 14 with value: 0.9274823151962186.
+[I 2026-12-03 15:51:45,249] Trial 25 finished with value: 0.9255982237815127 and parameters: {'iterations': 411, 'depth': 5, 'learning_rate': 0.05046582527477117, 'l2_leaf_reg': 1.6232929569875334}. Best is trial 14 with value: 0.9274823151962186.
+[I 2026-12-03 15:51:46,107] Trial 26 finished with value: 0.9253214021361788 and parameters: {'iterations': 419, 'depth': 4, 'learning_rate': 0.05192182281927025, 'l2_leaf_reg': 0.45765448203195297}. Best is trial 14 with value: 0.9274823151962186.
+[I 2026-12-03 15:51:46,911] Trial 27 finished with value: 0.9264798730857967 and parameters: {'iterations': 450, 'depth': 7, 'learning_rate': 0.0960996775003192, 'l2_leaf_reg': 0.37742727061975323}. Best is trial 14 with value: 0.9274823151962186.
+[I 2026-12-03 15:51:47,748] Trial 28 finished with value: 0.9275037043894885 and parameters: {'iterations': 468, 'depth': 5, 'learning_rate': 0.07183909122779224, 'l2_leaf_reg': 0.14797208831272268}. Best is trial 28 with value: 0.9275037043894885.
+[I 2026-12-03 15:51:48,338] Trial 29 finished with value: 0.9273848979283514 and parameters: {'iterations': 436, 'depth': 5, 'learning_rate': 0.16159172616441417, 'l2_leaf_reg': 0.25063085592060075}. Best is trial 28 with value: 0.9275037043894885.
+[I 2026-12-03 15:51:49,082] Trial 30 finished with value: 0.9269969849010145 and parameters: {'iterations': 341, 'depth': 5, 'learning_rate': 0.11311844086023519, 'l2_leaf_reg': 0.11711108630726318}. Best is trial 28 with value: 0.9275037043894885.
+[I 2026-12-03 15:51:49,690] Trial 31 finished with value: 0.9271872709945728 and parameters: {'iterations': 407, 'depth': 5, 'learning_rate': 0.15380817057406354, 'l2_leaf_reg': 0.31040505781478156}. Best is trial 28 with value: 0.9275037043894885.
+[I 2026-12-03 15:51:50,576] Trial 32 finished with value: 0.9274390474203309 and parameters: {'iterations': 485, 'depth': 5, 'learning_rate': 0.1058539920483492, 'l2_leaf_reg': 0.1723324734119782}. Best is trial 28 with value: 0.9275037043894885.
+[I 2026-12-03 15:51:51,499] Trial 33 finished with value: 0.9267280798480751 and parameters: {'iterations': 415, 'depth': 5, 'learning_rate': 0.049992985957589, 'l2_leaf_reg': 0.1452139829307449}. Best is trial 28 with value: 0.9275037043894885.
+[I 2026-12-03 15:51:52,363] Trial 34 finished with value: 0.927519307273408 and parameters: {'iterations': 482, 'depth': 5, 'learning_rate': 0.1123531449388431, 'l2_leaf_reg': 0.12473262883703037}. Best is trial 34 with value: 0.927519307273408.
+[I 2026-12-03 15:51:53,260] Trial 35 finished with value: 0.927654177220204 and parameters: {'iterations': 454, 'depth': 5, 'learning_rate': 0.07834839431986317, 'l2_leaf_reg': 0.13877149385784984}. Best is trial 35 with value: 0.927654177220204.
+[I 2026-12-03 15:51:54,156] Trial 36 finished with value: 0.9269342854892488 and parameters: {'iterations': 463, 'depth': 7, 'learning_rate': 0.06729096598823746, 'l2_leaf_reg': 0.2650509966758035}. Best is trial 35 with value: 0.927654177220204.
+[I 2026-12-03 15:51:55,157] Trial 37 finished with value: 0.9266896196028415 and parameters: {'iterations': 490, 'depth': 4, 'learning_rate': 0.08090302417042324, 'l2_leaf_reg': 0.10125708047358596}. Best is trial 35 with value: 0.927654177220204.
+[I 2026-12-03 15:51:56,105] Trial 38 finished with value: 0.9263142003976836 and parameters: {'iterations': 464, 'depth': 4, 'learning_rate': 0.048357853590529, 'l2_leaf_reg': 0.14622709350757299}. Best is trial 35 with value: 0.927654177220204.
+[I 2026-12-03 15:51:56,883] Trial 39 finished with value: 0.9269715654425255 and parameters: {'iterations': 431, 'depth': 6, 'learning_rate': 0.09616071077071604, 'l2_leaf_reg': 0.14306134898567568}. Best is trial 35 with value: 0.927654177220204.
+[done] adult/catboost seed=0 n_train=29304: roc_auc=0.9304, accuracy=0.8780
+[done] adult/catboost seed=1 n_train=29304: roc_auc=0.9316, accuracy=0.8778
+[done] adult/catboost seed=2 n_train=29304: roc_auc=0.9338, accuracy=0.8771
+[done] adult/catboost seed=3 n_train=29304: roc_auc=0.9271, accuracy=0.8741
+[done] adult/catboost seed=4 n_train=29304: roc_auc=0.9268, accuracy=0.8736
+[done] adult/catboost seed=5 n_train=29304: roc_auc=0.9233, accuracy=0.8700
+[done] adult/catboost seed=6 n_train=29304: roc_auc=0.9252, accuracy=0.8676
+[done] adult/catboost seed=7 n_train=29304: roc_auc=0.9297, accuracy=0.8714
+[done] adult/catboost seed=8 n_train=29304: roc_auc=0.9282, accuracy=0.8730
+[done] adult/catboost seed=9 n_train=29304: roc_auc=0.9279, accuracy=0.8715
+[tune] california_housing/xgboost with 40 trials
+[I 2026-12-03 15:52:07,456] A new study created in memory with name: no-name-889cdb33-fde3-48a0-a2e1-2773ba3f782f
+[I 2026-12-03 15:52:07,816] Trial 0 finished with value: 0.470785453855466 and parameters: {'n_estimators': 320, 'max_depth': 7, 'learning_rate': 0.07768811685516967, 'min_child_weight': 6}. Best is trial 0 with value: 0.470785453855466.
+[I 2026-12-03 15:52:08,029] Trial 1 finished with value: 0.4854839159147479 and parameters: {'n_estimators': 269, 'max_depth': 6, 'learning_rate': 0.04429649570464297, 'min_child_weight': 9}. Best is trial 0 with value: 0.470785453855466.
+[I 2026-12-03 15:52:08,202] Trial 2 finished with value: 0.4718768098511197 and parameters: {'n_estimators': 486, 'max_depth': 4, 'learning_rate': 0.1477317633429356, 'min_child_weight': 6}. Best is trial 0 with value: 0.470785453855466.
+[I 2026-12-03 15:52:09,039] Trial 3 finished with value: 0.509016905100696 and parameters: {'n_estimators': 327, 'max_depth': 8, 'learning_rate': 0.012732945242475176, 'min_child_weight': 1}. Best is trial 0 with value: 0.470785453855466.
+[I 2026-12-03 15:52:09,160] Trial 4 finished with value: 0.4793163228772297 and parameters: {'n_estimators': 108, 'max_depth': 7, 'learning_rate': 0.1410690937355148, 'min_child_weight': 9}. Best is trial 0 with value: 0.470785453855466.
+[I 2026-12-03 15:52:09,689] Trial 5 finished with value: 0.4742489043400676 and parameters: {'n_estimators': 492, 'max_depth': 7, 'learning_rate': 0.048046413497514796, 'min_child_weight': 8}. Best is trial 0 with value: 0.470785453855466.
+[I 2026-12-03 15:52:09,834] Trial 6 finished with value: 0.588303040730587 and parameters: {'n_estimators': 147, 'max_depth': 6, 'learning_rate': 0.01628359108363256, 'min_child_weight': 10}. Best is trial 0 with value: 0.470785453855466.
+[I 2026-12-03 15:52:09,960] Trial 7 finished with value: 0.5295572101188785 and parameters: {'n_estimators': 309, 'max_depth': 4, 'learning_rate': 0.024591256383397347, 'min_child_weight': 8}. Best is trial 0 with value: 0.470785453855466.
+[I 2026-12-03 15:52:10,132] Trial 8 finished with value: 0.5809725799181219 and parameters: {'n_estimators': 282, 'max_depth': 5, 'learning_rate': 0.010659941309425505, 'min_child_weight': 7}. Best is trial 0 with value: 0.470785453855466.
+[I 2026-12-03 15:52:10,287] Trial 9 finished with value: 0.480059393196379 and parameters: {'n_estimators': 345, 'max_depth': 6, 'learning_rate': 0.247759517096838, 'min_child_weight': 7}. Best is trial 0 with value: 0.470785453855466.
+[I 2026-12-03 15:52:10,923] Trial 10 finished with value: 0.4705626435410651 and parameters: {'n_estimators': 370, 'max_depth': 8, 'learning_rate': 0.06477414968051669, 'min_child_weight': 4}. Best is trial 10 with value: 0.4705626435410651.
+[I 2026-12-03 15:52:11,526] Trial 11 finished with value: 0.46894306760932825 and parameters: {'n_estimators': 362, 'max_depth': 8, 'learning_rate': 0.09566920678947191, 'min_child_weight': 4}. Best is trial 11 with value: 0.46894306760932825.
+[I 2026-12-03 15:52:11,764] Trial 12 finished with value: 0.48978013942627613 and parameters: {'n_estimators': 225, 'max_depth': 8, 'learning_rate': 0.2493214508129377, 'min_child_weight': 4}. Best is trial 11 with value: 0.46894306760932825.
+[I 2026-12-03 15:52:12,230] Trial 13 finished with value: 0.47179655922675173 and parameters: {'n_estimators': 402, 'max_depth': 7, 'learning_rate': 0.13010821898908714, 'min_child_weight': 3}. Best is trial 11 with value: 0.46894306760932825.
+[I 2026-12-03 15:52:12,863] Trial 14 finished with value: 0.48607740334784316 and parameters: {'n_estimators': 459, 'max_depth': 7, 'learning_rate': 0.02325089856671668, 'min_child_weight': 2}. Best is trial 11 with value: 0.46894306760932825.
+[I 2026-12-03 15:52:13,098] Trial 15 finished with value: 0.4670746264695571 and parameters: {'n_estimators': 410, 'max_depth': 5, 'learning_rate': 0.09155151879785799, 'min_child_weight': 4}. Best is trial 15 with value: 0.4670746264695571.
+[I 2026-12-03 15:52:13,205] Trial 16 finished with value: 0.5115649474470455 and parameters: {'n_estimators': 347, 'max_depth': 3, 'learning_rate': 0.06255488511192796, 'min_child_weight': 5}. Best is trial 15 with value: 0.4670746264695571.
+[I 2026-12-03 15:52:13,296] Trial 17 finished with value: 0.4901522346715078 and parameters: {'n_estimators': 292, 'max_depth': 3, 'learning_rate': 0.14569347266136926, 'min_child_weight': 4}. Best is trial 15 with value: 0.4670746264695571.
+[I 2026-12-03 15:52:13,413] Trial 18 finished with value: 0.4823808371675074 and parameters: {'n_estimators': 399, 'max_depth': 3, 'learning_rate': 0.1701067395975824, 'min_child_weight': 3}. Best is trial 15 with value: 0.4670746264695571.
+[I 2026-12-03 15:52:13,520] Trial 19 finished with value: 0.5327604664368589 and parameters: {'n_estimators': 470, 'max_depth': 2, 'learning_rate': 0.058863137546182165, 'min_child_weight': 2}. Best is trial 15 with value: 0.4670746264695571.
+[I 2026-12-03 15:52:13,751] Trial 20 finished with value: 0.4757614203543904 and parameters: {'n_estimators': 407, 'max_depth': 5, 'learning_rate': 0.0686861577166125, 'min_child_weight': 1}. Best is trial 15 with value: 0.4670746264695571.
+[I 2026-12-03 15:52:14,385] Trial 21 finished with value: 0.46953809442719835 and parameters: {'n_estimators': 394, 'max_depth': 8, 'learning_rate': 0.07455436284329914, 'min_child_weight': 5}. Best is trial 15 with value: 0.4670746264695571.
+[I 2026-12-03 15:52:14,970] Trial 22 finished with value: 0.4779498250893308 and parameters: {'n_estimators': 398, 'max_depth': 8, 'learning_rate': 0.17120616187827642, 'min_child_weight': 6}. Best is trial 15 with value: 0.4670746264695571.
+[I 2026-12-03 15:52:15,842] Trial 23 finished with value: 0.4753743009590895 and parameters: {'n_estimators': 485, 'max_depth': 8, 'learning_rate': 0.16619865037891138, 'min_child_weight': 2}. Best is trial 15 with value: 0.4670746264695571.
+[I 2026-12-03 15:52:16,165] Trial 24 finished with value: 0.47124245058554615 and parameters: {'n_estimators': 413, 'max_depth': 6, 'learning_rate': 0.06616480240612871, 'min_child_weight': 6}. Best is trial 15 with value: 0.4670746264695571.
+[I 2026-12-03 15:52:16,739] Trial 25 finished with value: 0.47466428311824477 and parameters: {'n_estimators': 310, 'max_depth': 8, 'learning_rate': 0.09058127129700835, 'min_child_weight': 2}. Best is trial 15 with value: 0.4670746264695571.
+[I 2026-12-03 15:52:17,395] Trial 26 finished with value: 0.4779894075888097 and parameters: {'n_estimators': 365, 'max_depth': 8, 'learning_rate': 0.037913962145136614, 'min_child_weight': 4}. Best is trial 15 with value: 0.4670746264695571.
+[I 2026-12-03 15:52:18,234] Trial 27 finished with value: 0.47552685282001805 and parameters: {'n_estimators': 461, 'max_depth': 8, 'learning_rate': 0.034972294830343066, 'min_child_weight': 4}. Best is trial 15 with value: 0.4670746264695571.
+[I 2026-12-03 15:52:18,325] Trial 28 finished with value: 0.5197598530989329 and parameters: {'n_estimators': 400, 'max_depth': 2, 'learning_rate': 0.10173106079890189, 'min_child_weight': 4}. Best is trial 15 with value: 0.4670746264695571.
+[I 2026-12-03 15:52:18,675] Trial 29 finished with value: 0.4716838653968811 and parameters: {'n_estimators': 429, 'max_depth': 6, 'learning_rate': 0.05033020355008119, 'min_child_weight': 4}. Best is trial 15 with value: 0.4670746264695571.
+[I 2026-12-03 15:52:19,149] Trial 30 finished with value: 0.468147088998112 and parameters: {'n_estimators': 437, 'max_depth': 7, 'learning_rate': 0.08975114507112114, 'min_child_weight': 5}. Best is trial 15 with value: 0.4670746264695571.
+[I 2026-12-03 15:52:19,632] Trial 31 finished with value: 0.4674911259444337 and parameters: {'n_estimators': 461, 'max_depth': 7, 'learning_rate': 0.11860858421509686, 'min_child_weight': 5}. Best is trial 15 with value: 0.4670746264695571.
+[I 2026-12-03 15:52:20,033] Trial 32 finished with value: 0.47118684703823493 and parameters: {'n_estimators': 342, 'max_depth': 7, 'learning_rate': 0.14066590448508953, 'min_child_weight': 3}. Best is trial 15 with value: 0.4670746264695571.
+[I 2026-12-03 15:52:20,698] Trial 33 finished with value: 0.4697538166591782 and parameters: {'n_estimators': 453, 'max_depth': 8, 'learning_rate': 0.11631979956029465, 'min_child_weight': 6}. Best is trial 15 with value: 0.4670746264695571.
+[I 2026-12-03 15:52:21,080] Trial 34 finished with value: 0.4664557601902166 and parameters: {'n_estimators': 462, 'max_depth': 6, 'learning_rate': 0.08837720959721329, 'min_child_weight': 4}. Best is trial 34 with value: 0.4664557601902166.
+[I 2026-12-03 15:52:21,448] Trial 35 finished with value: 0.4669196034739596 and parameters: {'n_estimators': 452, 'max_depth': 6, 'learning_rate': 0.10081516745253515, 'min_child_weight': 3}. Best is trial 34 with value: 0.4664557601902166.
+[I 2026-12-03 15:52:21,722] Trial 36 finished with value: 0.4655469771402261 and parameters: {'n_estimators': 478, 'max_depth': 5, 'learning_rate': 0.10688798172834184, 'min_child_weight': 4}. Best is trial 36 with value: 0.4655469771402261.
+[I 2026-12-03 15:52:21,869] Trial 37 finished with value: 0.4747619428768745 and parameters: {'n_estimators': 457, 'max_depth': 6, 'learning_rate': 0.2194066772675989, 'min_child_weight': 4}. Best is trial 36 with value: 0.4655469771402261.
+[I 2026-12-03 15:52:22,109] Trial 38 finished with value: 0.4721966693470599 and parameters: {'n_estimators': 410, 'max_depth': 5, 'learning_rate': 0.11214483859146823, 'min_child_weight': 4}. Best is trial 36 with value: 0.4655469771402261.
+[I 2026-12-03 15:52:22,401] Trial 39 finished with value: 0.464661915869094 and parameters: {'n_estimators': 495, 'max_depth': 5, 'learning_rate': 0.10773915353436705, 'min_child_weight': 2}. Best is trial 39 with value: 0.464661915869094.
+[done] california_housing/xgboost seed=0 n_train=12384: rmse=0.4482
+[done] california_housing/xgboost seed=1 n_train=12384: rmse=0.4594
+[done] california_housing/xgboost seed=2 n_train=12384: rmse=0.4655
+[done] california_housing/xgboost seed=3 n_train=12384: rmse=0.4505
+[done] california_housing/xgboost seed=4 n_train=12384: rmse=0.4553
+[done] california_housing/xgboost seed=5 n_train=12384: rmse=0.4574
+[done] california_housing/xgboost seed=6 n_train=12384: rmse=0.4726
+[done] california_housing/xgboost seed=7 n_train=12384: rmse=0.4623
+[done] california_housing/xgboost seed=8 n_train=12384: rmse=0.4619
+[done] california_housing/xgboost seed=9 n_train=12384: rmse=0.4556
+[tune] california_housing/lightgbm with 40 trials
+[I 2026-12-03 15:52:25,295] A new study created in memory with name: no-name-eae008f8-c367-4ec5-ab62-24b9cd7fb84b
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:25,615] Trial 0 finished with value: 0.4604770301738496 and parameters: {'n_estimators': 320, 'num_leaves': 48, 'learning_rate': 0.07768811685516967, 'min_child_samples': 30}. Best is trial 0 with value: 0.4604770301738496.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:25,865] Trial 1 finished with value: 0.4700502265852179 and parameters: {'n_estimators': 269, 'num_leaves': 44, 'learning_rate': 0.04429649570464297, 'min_child_samples': 46}. Best is trial 0 with value: 0.4604770301738496.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:26,143] Trial 2 finished with value: 0.46412721060183043 and parameters: {'n_estimators': 486, 'num_leaves': 29, 'learning_rate': 0.1477317633429356, 'min_child_samples': 29}. Best is trial 0 with value: 0.4604770301738496.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:26,594] Trial 3 finished with value: 0.49477384754030174 and parameters: {'n_estimators': 327, 'num_leaves': 60, 'learning_rate': 0.012732945242475176, 'min_child_samples': 9}. Best is trial 0 with value: 0.4604770301738496.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:26,722] Trial 4 finished with value: 0.46837010256545536 and parameters: {'n_estimators': 108, 'num_leaves': 55, 'learning_rate': 0.1410690937355148, 'min_child_samples': 45}. Best is trial 0 with value: 0.4604770301738496.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:27,271] Trial 5 finished with value: 0.4594243220282914 and parameters: {'n_estimators': 492, 'num_leaves': 53, 'learning_rate': 0.048046413497514796, 'min_child_samples': 40}. Best is trial 5 with value: 0.4594243220282914.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:27,456] Trial 6 finished with value: 0.5631329634039043 and parameters: {'n_estimators': 147, 'num_leaves': 44, 'learning_rate': 0.01628359108363256, 'min_child_samples': 48}. Best is trial 5 with value: 0.4594243220282914.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:27,681] Trial 7 finished with value: 0.4859166045284176 and parameters: {'n_estimators': 309, 'num_leaves': 31, 'learning_rate': 0.024591256383397347, 'min_child_samples': 40}. Best is trial 5 with value: 0.4594243220282914.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:27,934] Trial 8 finished with value: 0.5344432462312618 and parameters: {'n_estimators': 282, 'num_leaves': 40, 'learning_rate': 0.010659941309425505, 'min_child_samples': 33}. Best is trial 5 with value: 0.4594243220282914.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:28,108] Trial 9 finished with value: 0.4712412258786748 and parameters: {'n_estimators': 345, 'num_leaves': 43, 'learning_rate': 0.247759517096838, 'min_child_samples': 36}. Best is trial 5 with value: 0.4594243220282914.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:28,626] Trial 10 finished with value: 0.4788033227677617 and parameters: {'n_estimators': 490, 'num_leaves': 41, 'learning_rate': 0.015297848240651236, 'min_child_samples': 19}. Best is trial 5 with value: 0.4594243220282914.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:28,865] Trial 11 finished with value: 0.46412468396898093 and parameters: {'n_estimators': 375, 'num_leaves': 62, 'learning_rate': 0.09306997268617155, 'min_child_samples': 44}. Best is trial 5 with value: 0.4594243220282914.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:29,309] Trial 12 finished with value: 0.4645306521927085 and parameters: {'n_estimators': 427, 'num_leaves': 52, 'learning_rate': 0.030809830889911228, 'min_child_samples': 34}. Best is trial 5 with value: 0.4594243220282914.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:29,552] Trial 13 finished with value: 0.4595532045775932 and parameters: {'n_estimators': 222, 'num_leaves': 52, 'learning_rate': 0.14818156226282417, 'min_child_samples': 33}. Best is trial 5 with value: 0.4594243220282914.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:29,674] Trial 14 finished with value: 0.4696836550482407 and parameters: {'n_estimators': 150, 'num_leaves': 40, 'learning_rate': 0.14921214044108677, 'min_child_samples': 38}. Best is trial 5 with value: 0.4594243220282914.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:29,914] Trial 15 finished with value: 0.46964703723064505 and parameters: {'n_estimators': 477, 'num_leaves': 57, 'learning_rate': 0.2116339306083018, 'min_child_samples': 30}. Best is trial 5 with value: 0.4594243220282914.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:30,168] Trial 16 finished with value: 0.4720204863925762 and parameters: {'n_estimators': 230, 'num_leaves': 55, 'learning_rate': 0.03698041887772908, 'min_child_samples': 30}. Best is trial 5 with value: 0.4594243220282914.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:30,274] Trial 17 finished with value: 0.46963581940247195 and parameters: {'n_estimators': 116, 'num_leaves': 44, 'learning_rate': 0.1828808032525522, 'min_child_samples': 28}. Best is trial 5 with value: 0.4594243220282914.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:30,661] Trial 18 finished with value: 0.4563463751345227 and parameters: {'n_estimators': 427, 'num_leaves': 44, 'learning_rate': 0.058483604843057646, 'min_child_samples': 26}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:31,179] Trial 19 finished with value: 0.4656591370683062 and parameters: {'n_estimators': 486, 'num_leaves': 53, 'learning_rate': 0.029464310151860684, 'min_child_samples': 44}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:31,710] Trial 20 finished with value: 0.4625701580038531 and parameters: {'n_estimators': 455, 'num_leaves': 56, 'learning_rate': 0.02973176626660845, 'min_child_samples': 23}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:32,080] Trial 21 finished with value: 0.45966948825369525 and parameters: {'n_estimators': 496, 'num_leaves': 39, 'learning_rate': 0.0813784334132687, 'min_child_samples': 42}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:32,625] Trial 22 finished with value: 0.45913715584317194 and parameters: {'n_estimators': 456, 'num_leaves': 61, 'learning_rate': 0.06590303526924639, 'min_child_samples': 35}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:32,967] Trial 23 finished with value: 0.45803194228013944 and parameters: {'n_estimators': 451, 'num_leaves': 39, 'learning_rate': 0.08554147668409345, 'min_child_samples': 30}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:33,340] Trial 24 finished with value: 0.4575914154615636 and parameters: {'n_estimators': 454, 'num_leaves': 37, 'learning_rate': 0.05995290864351409, 'min_child_samples': 21}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:33,701] Trial 25 finished with value: 0.46191898486398525 and parameters: {'n_estimators': 475, 'num_leaves': 38, 'learning_rate': 0.04212570203533411, 'min_child_samples': 19}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:34,011] Trial 26 finished with value: 0.46379474079036787 and parameters: {'n_estimators': 414, 'num_leaves': 46, 'learning_rate': 0.10018315522953741, 'min_child_samples': 19}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:34,374] Trial 27 finished with value: 0.4591160704109575 and parameters: {'n_estimators': 409, 'num_leaves': 41, 'learning_rate': 0.08143601259477481, 'min_child_samples': 28}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:34,808] Trial 28 finished with value: 0.4591819914140744 and parameters: {'n_estimators': 484, 'num_leaves': 48, 'learning_rate': 0.0749645586181566, 'min_child_samples': 23}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:35,042] Trial 29 finished with value: 0.46656159023048416 and parameters: {'n_estimators': 402, 'num_leaves': 27, 'learning_rate': 0.0632850478349033, 'min_child_samples': 20}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:35,474] Trial 30 finished with value: 0.45902024318269785 and parameters: {'n_estimators': 418, 'num_leaves': 51, 'learning_rate': 0.04998801260018231, 'min_child_samples': 28}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:35,880] Trial 31 finished with value: 0.458515704041311 and parameters: {'n_estimators': 418, 'num_leaves': 51, 'learning_rate': 0.0500885796052398, 'min_child_samples': 26}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:36,296] Trial 32 finished with value: 0.46089507804494995 and parameters: {'n_estimators': 446, 'num_leaves': 34, 'learning_rate': 0.07517440277245277, 'min_child_samples': 35}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:36,765] Trial 33 finished with value: 0.46042451495279907 and parameters: {'n_estimators': 480, 'num_leaves': 44, 'learning_rate': 0.04173613458845753, 'min_child_samples': 28}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:37,108] Trial 34 finished with value: 0.46702157762879704 and parameters: {'n_estimators': 434, 'num_leaves': 37, 'learning_rate': 0.0320200828518742, 'min_child_samples': 26}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:37,535] Trial 35 finished with value: 0.45914962658049907 and parameters: {'n_estimators': 367, 'num_leaves': 53, 'learning_rate': 0.057958092292812964, 'min_child_samples': 23}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:37,853] Trial 36 finished with value: 0.46090501779694837 and parameters: {'n_estimators': 449, 'num_leaves': 37, 'learning_rate': 0.09836082936039879, 'min_child_samples': 23}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:38,258] Trial 37 finished with value: 0.45803499310885193 and parameters: {'n_estimators': 499, 'num_leaves': 37, 'learning_rate': 0.07427346676721885, 'min_child_samples': 12}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:38,522] Trial 38 finished with value: 0.4612112999235422 and parameters: {'n_estimators': 489, 'num_leaves': 37, 'learning_rate': 0.1350552596327144, 'min_child_samples': 20}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:52:38,799] Trial 39 finished with value: 0.4630547757009977 and parameters: {'n_estimators': 404, 'num_leaves': 35, 'learning_rate': 0.08137184500179279, 'min_child_samples': 18}. Best is trial 18 with value: 0.4563463751345227.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] california_housing/lightgbm seed=0 n_train=12384: rmse=0.4474
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] california_housing/lightgbm seed=1 n_train=12384: rmse=0.4498
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] california_housing/lightgbm seed=2 n_train=12384: rmse=0.4602
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] california_housing/lightgbm seed=3 n_train=12384: rmse=0.4376
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] california_housing/lightgbm seed=4 n_train=12384: rmse=0.4491
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] california_housing/lightgbm seed=5 n_train=12384: rmse=0.4494
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] california_housing/lightgbm seed=6 n_train=12384: rmse=0.4617
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] california_housing/lightgbm seed=7 n_train=12384: rmse=0.4632
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] california_housing/lightgbm seed=8 n_train=12384: rmse=0.4524
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] california_housing/lightgbm seed=9 n_train=12384: rmse=0.4522
+[tune] california_housing/catboost with 40 trials
+[I 2026-12-03 15:52:42,880] A new study created in memory with name: no-name-98ce893c-10b7-40f2-a44d-d06efa817cd2
+[I 2026-12-03 15:52:43,218] Trial 0 finished with value: 0.47620533644956176 and parameters: {'iterations': 320, 'depth': 7, 'learning_rate': 0.07768811685516967, 'l2_leaf_reg': 1.2296071107325712}. Best is trial 0 with value: 0.47620533644956176.
+[I 2026-12-03 15:52:43,442] Trial 1 finished with value: 0.513653715510906 and parameters: {'iterations': 269, 'depth': 6, 'learning_rate': 0.04429649570464297, 'l2_leaf_reg': 6.074996073425697}. Best is trial 0 with value: 0.47620533644956176.
+[I 2026-12-03 15:52:43,764] Trial 2 finished with value: 0.46418172616772835 and parameters: {'iterations': 486, 'depth': 5, 'learning_rate': 0.1477317633429356, 'l2_leaf_reg': 1.1423254155608376}. Best is trial 2 with value: 0.46418172616772835.
+[I 2026-12-03 15:52:44,241] Trial 3 finished with value: 0.5528170005029586 and parameters: {'iterations': 327, 'depth': 8, 'learning_rate': 0.012732945242475176, 'l2_leaf_reg': 0.1493683554419846}. Best is trial 2 with value: 0.46418172616772835.
+[I 2026-12-03 15:52:44,364] Trial 4 finished with value: 0.49741635264141293 and parameters: {'iterations': 108, 'depth': 7, 'learning_rate': 0.1410690937355148, 'l2_leaf_reg': 5.49571618641162}. Best is trial 2 with value: 0.46418172616772835.
+[I 2026-12-03 15:52:44,871] Trial 5 finished with value: 0.4762733068033794 and parameters: {'iterations': 492, 'depth': 7, 'learning_rate': 0.048046413497514796, 'l2_leaf_reg': 3.639639356786391}. Best is trial 2 with value: 0.46418172616772835.
+[I 2026-12-03 15:52:45,013] Trial 6 finished with value: 0.6434084510507072 and parameters: {'iterations': 147, 'depth': 6, 'learning_rate': 0.01628359108363256, 'l2_leaf_reg': 7.750644796341918}. Best is trial 2 with value: 0.46418172616772835.
+[I 2026-12-03 15:52:45,218] Trial 7 finished with value: 0.5502478368094493 and parameters: {'iterations': 309, 'depth': 5, 'learning_rate': 0.024591256383397347, 'l2_leaf_reg': 3.535634629148812}. Best is trial 2 with value: 0.46418172616772835.
+[I 2026-12-03 15:52:45,445] Trial 8 finished with value: 0.6109365779483575 and parameters: {'iterations': 282, 'depth': 6, 'learning_rate': 0.010659941309425505, 'l2_leaf_reg': 1.7189806743319385}. Best is trial 2 with value: 0.46418172616772835.
+[I 2026-12-03 15:52:45,726] Trial 9 finished with value: 0.46685932926163043 and parameters: {'iterations': 345, 'depth': 6, 'learning_rate': 0.247759517096838, 'l2_leaf_reg': 2.3101522250182382}. Best is trial 2 with value: 0.46418172616772835.
+[I 2026-12-03 15:52:46,047] Trial 10 finished with value: 0.47505697955975085 and parameters: {'iterations': 492, 'depth': 4, 'learning_rate': 0.20879207020738577, 'l2_leaf_reg': 0.44151431095905186}. Best is trial 2 with value: 0.46418172616772835.
+[I 2026-12-03 15:52:46,280] Trial 11 finished with value: 0.4722808363416387 and parameters: {'iterations': 389, 'depth': 4, 'learning_rate': 0.20193527281180404, 'l2_leaf_reg': 1.4430564015958625}. Best is trial 2 with value: 0.46418172616772835.
+[I 2026-12-03 15:52:46,717] Trial 12 finished with value: 0.46618946224335955 and parameters: {'iterations': 407, 'depth': 7, 'learning_rate': 0.25860397069785673, 'l2_leaf_reg': 0.8237171763262753}. Best is trial 2 with value: 0.46418172616772835.
+[I 2026-12-03 15:52:47,189] Trial 13 finished with value: 0.465852151159444 and parameters: {'iterations': 445, 'depth': 7, 'learning_rate': 0.16453313445134954, 'l2_leaf_reg': 0.5287111092702277}. Best is trial 2 with value: 0.46418172616772835.
+[I 2026-12-03 15:52:47,644] Trial 14 finished with value: 0.4714331478206581 and parameters: {'iterations': 443, 'depth': 7, 'learning_rate': 0.07760446990831617, 'l2_leaf_reg': 0.19808006132221967}. Best is trial 2 with value: 0.46418172616772835.
+[I 2026-12-03 15:52:48,003] Trial 15 finished with value: 0.465216627873491 and parameters: {'iterations': 447, 'depth': 6, 'learning_rate': 0.11301963766849189, 'l2_leaf_reg': 0.641129623544029}. Best is trial 2 with value: 0.46418172616772835.
+[I 2026-12-03 15:52:48,256] Trial 16 finished with value: 0.4691224924473474 and parameters: {'iterations': 377, 'depth': 5, 'learning_rate': 0.17183917109752725, 'l2_leaf_reg': 0.4689271757911147}. Best is trial 2 with value: 0.46418172616772835.
+[I 2026-12-03 15:52:48,542] Trial 17 finished with value: 0.4850031915720662 and parameters: {'iterations': 432, 'depth': 5, 'learning_rate': 0.06769716041188496, 'l2_leaf_reg': 0.7168779583049959}. Best is trial 2 with value: 0.46418172616772835.
+[I 2026-12-03 15:52:48,934] Trial 18 finished with value: 0.4598766932559296 and parameters: {'iterations': 491, 'depth': 6, 'learning_rate': 0.17329573304000798, 'l2_leaf_reg': 4.722332786597445}. Best is trial 18 with value: 0.4598766932559296.
+[I 2026-12-03 15:52:49,202] Trial 19 finished with value: 0.47049974249540927 and parameters: {'iterations': 471, 'depth': 4, 'learning_rate': 0.15362374184286537, 'l2_leaf_reg': 4.710887163989692}. Best is trial 18 with value: 0.4598766932559296.
+[I 2026-12-03 15:52:49,595] Trial 20 finished with value: 0.46746392475235515 and parameters: {'iterations': 494, 'depth': 6, 'learning_rate': 0.08941774488507945, 'l2_leaf_reg': 1.5273477825172062}. Best is trial 18 with value: 0.4598766932559296.
+[I 2026-12-03 15:52:49,850] Trial 21 finished with value: 0.4916464268570328 and parameters: {'iterations': 451, 'depth': 4, 'learning_rate': 0.07605107194109921, 'l2_leaf_reg': 7.412783209358842}. Best is trial 18 with value: 0.4598766932559296.
+[I 2026-12-03 15:52:50,149] Trial 22 finished with value: 0.4683180337620273 and parameters: {'iterations': 371, 'depth': 6, 'learning_rate': 0.121429388489588, 'l2_leaf_reg': 1.180205129708413}. Best is trial 18 with value: 0.4598766932559296.
+[I 2026-12-03 15:52:50,539] Trial 23 finished with value: 0.46311911359658886 and parameters: {'iterations': 488, 'depth': 6, 'learning_rate': 0.11560989130574027, 'l2_leaf_reg': 0.2980754156758783}. Best is trial 18 with value: 0.4598766932559296.
+[I 2026-12-03 15:52:50,785] Trial 24 finished with value: 0.47624843341137024 and parameters: {'iterations': 425, 'depth': 4, 'learning_rate': 0.2854515512218053, 'l2_leaf_reg': 0.3975610355630577}. Best is trial 18 with value: 0.4598766932559296.
+[I 2026-12-03 15:52:51,107] Trial 25 finished with value: 0.47501862577008863 and parameters: {'iterations': 485, 'depth': 5, 'learning_rate': 0.0891262064189287, 'l2_leaf_reg': 0.25260881262727164}. Best is trial 18 with value: 0.4598766932559296.
+[I 2026-12-03 15:52:51,606] Trial 26 finished with value: 0.4640403300647843 and parameters: {'iterations': 494, 'depth': 7, 'learning_rate': 0.22477703081661546, 'l2_leaf_reg': 3.620216818287011}. Best is trial 18 with value: 0.4598766932559296.
+[I 2026-12-03 15:52:52,064] Trial 27 finished with value: 0.46124077112577627 and parameters: {'iterations': 449, 'depth': 7, 'learning_rate': 0.2902090350613514, 'l2_leaf_reg': 9.739513864086415}. Best is trial 18 with value: 0.4598766932559296.
+[I 2026-12-03 15:52:52,504] Trial 28 finished with value: 0.4581771546860479 and parameters: {'iterations': 434, 'depth': 7, 'learning_rate': 0.2610753584769024, 'l2_leaf_reg': 8.862952404174704}. Best is trial 28 with value: 0.4581771546860479.
+[I 2026-12-03 15:52:52,960] Trial 29 finished with value: 0.46127766714147134 and parameters: {'iterations': 441, 'depth': 7, 'learning_rate': 0.25361757611087354, 'l2_leaf_reg': 9.954046662678365}. Best is trial 28 with value: 0.4581771546860479.
+[I 2026-12-03 15:52:53,354] Trial 30 finished with value: 0.46361633428835497 and parameters: {'iterations': 497, 'depth': 6, 'learning_rate': 0.21811911496509725, 'l2_leaf_reg': 7.889317145627497}. Best is trial 28 with value: 0.4581771546860479.
+[I 2026-12-03 15:52:53,788] Trial 31 finished with value: 0.4644938451252426 and parameters: {'iterations': 430, 'depth': 7, 'learning_rate': 0.2456900391180631, 'l2_leaf_reg': 6.006681001552523}. Best is trial 28 with value: 0.4581771546860479.
+[I 2026-12-03 15:52:54,260] Trial 32 finished with value: 0.45766487087227636 and parameters: {'iterations': 464, 'depth': 7, 'learning_rate': 0.16526237894036214, 'l2_leaf_reg': 6.723543356048916}. Best is trial 32 with value: 0.45766487087227636.
+[I 2026-12-03 15:52:54,693] Trial 33 finished with value: 0.46250599208358495 and parameters: {'iterations': 430, 'depth': 7, 'learning_rate': 0.1410495725196636, 'l2_leaf_reg': 7.6302954819934055}. Best is trial 32 with value: 0.45766487087227636.
+[I 2026-12-03 15:52:55,404] Trial 34 finished with value: 0.4617458854806893 and parameters: {'iterations': 493, 'depth': 8, 'learning_rate': 0.2742935753244357, 'l2_leaf_reg': 8.61482355884633}. Best is trial 32 with value: 0.45766487087227636.
+[I 2026-12-03 15:52:55,777] Trial 35 finished with value: 0.45945455873479824 and parameters: {'iterations': 362, 'depth': 7, 'learning_rate': 0.22408942558575007, 'l2_leaf_reg': 7.5425198010549686}. Best is trial 32 with value: 0.45766487087227636.
+[I 2026-12-03 15:52:56,224] Trial 36 finished with value: 0.4569293327477968 and parameters: {'iterations': 434, 'depth': 7, 'learning_rate': 0.16361215523527053, 'l2_leaf_reg': 3.500465311789464}. Best is trial 36 with value: 0.4569293327477968.
+[I 2026-12-03 15:52:56,601] Trial 37 finished with value: 0.4653856713130521 and parameters: {'iterations': 370, 'depth': 7, 'learning_rate': 0.13546755791677215, 'l2_leaf_reg': 5.749364143062387}. Best is trial 36 with value: 0.4569293327477968.
+[I 2026-12-03 15:52:57,104] Trial 38 finished with value: 0.4584554503048832 and parameters: {'iterations': 489, 'depth': 7, 'learning_rate': 0.1425388425837742, 'l2_leaf_reg': 8.47741189815406}. Best is trial 36 with value: 0.4569293327477968.
+[I 2026-12-03 15:52:57,540] Trial 39 finished with value: 0.4691879334034641 and parameters: {'iterations': 430, 'depth': 7, 'learning_rate': 0.0947389050060494, 'l2_leaf_reg': 5.29421211726901}. Best is trial 36 with value: 0.4569293327477968.
+[done] california_housing/catboost seed=0 n_train=12384: rmse=0.4392
+[done] california_housing/catboost seed=1 n_train=12384: rmse=0.4532
+[done] california_housing/catboost seed=2 n_train=12384: rmse=0.4543
+[done] california_housing/catboost seed=3 n_train=12384: rmse=0.4332
+[done] california_housing/catboost seed=4 n_train=12384: rmse=0.4452
+[done] california_housing/catboost seed=5 n_train=12384: rmse=0.4455
+[done] california_housing/catboost seed=6 n_train=12384: rmse=0.4649
+[done] california_housing/catboost seed=7 n_train=12384: rmse=0.4610
+[done] california_housing/catboost seed=8 n_train=12384: rmse=0.4532
+[done] california_housing/catboost seed=9 n_train=12384: rmse=0.4499
+[tune] german_credit/xgboost with 40 trials
+[I 2026-12-03 15:53:05,739] A new study created in memory with name: no-name-056b4943-1cb5-45cd-bbef-96e3b22840d8
+[I 2026-12-03 15:53:05,769] Trial 0 finished with value: 0.7984523809523809 and parameters: {'n_estimators': 320, 'max_depth': 7, 'learning_rate': 0.07768811685516967, 'min_child_weight': 6}. Best is trial 0 with value: 0.7984523809523809.
+[I 2026-12-03 15:53:05,790] Trial 1 finished with value: 0.7796428571428571 and parameters: {'n_estimators': 269, 'max_depth': 6, 'learning_rate': 0.04429649570464297, 'min_child_weight': 9}. Best is trial 0 with value: 0.7984523809523809.
+[I 2026-12-03 15:53:05,817] Trial 2 finished with value: 0.7926785714285713 and parameters: {'n_estimators': 486, 'max_depth': 4, 'learning_rate': 0.1477317633429356, 'min_child_weight': 6}. Best is trial 0 with value: 0.7984523809523809.
+[I 2026-12-03 15:53:05,874] Trial 3 finished with value: 0.7761904761904761 and parameters: {'n_estimators': 327, 'max_depth': 8, 'learning_rate': 0.012732945242475176, 'min_child_weight': 1}. Best is trial 0 with value: 0.7984523809523809.
+[I 2026-12-03 15:53:05,894] Trial 4 finished with value: 0.7857142857142857 and parameters: {'n_estimators': 108, 'max_depth': 7, 'learning_rate': 0.1410690937355148, 'min_child_weight': 9}. Best is trial 0 with value: 0.7984523809523809.
+[I 2026-12-03 15:53:05,916] Trial 5 finished with value: 0.7877380952380952 and parameters: {'n_estimators': 492, 'max_depth': 7, 'learning_rate': 0.048046413497514796, 'min_child_weight': 8}. Best is trial 0 with value: 0.7984523809523809.
+[I 2026-12-03 15:53:05,933] Trial 6 finished with value: 0.7702380952380953 and parameters: {'n_estimators': 147, 'max_depth': 6, 'learning_rate': 0.01628359108363256, 'min_child_weight': 10}. Best is trial 0 with value: 0.7984523809523809.
+[I 2026-12-03 15:53:05,949] Trial 7 finished with value: 0.7754761904761904 and parameters: {'n_estimators': 309, 'max_depth': 4, 'learning_rate': 0.024591256383397347, 'min_child_weight': 8}. Best is trial 0 with value: 0.7984523809523809.
+[I 2026-12-03 15:53:06,034] Trial 8 finished with value: 0.7836904761904763 and parameters: {'n_estimators': 282, 'max_depth': 5, 'learning_rate': 0.010659941309425505, 'min_child_weight': 7}. Best is trial 0 with value: 0.7984523809523809.
+[I 2026-12-03 15:53:06,053] Trial 9 finished with value: 0.78875 and parameters: {'n_estimators': 345, 'max_depth': 6, 'learning_rate': 0.247759517096838, 'min_child_weight': 7}. Best is trial 0 with value: 0.7984523809523809.
+[I 2026-12-03 15:53:06,107] Trial 10 finished with value: 0.7876190476190477 and parameters: {'n_estimators': 370, 'max_depth': 8, 'learning_rate': 0.06477414968051669, 'min_child_weight': 4}. Best is trial 0 with value: 0.7984523809523809.
+[I 2026-12-03 15:53:06,125] Trial 11 finished with value: 0.8169047619047619 and parameters: {'n_estimators': 464, 'max_depth': 2, 'learning_rate': 0.2509779058772914, 'min_child_weight': 6}. Best is trial 11 with value: 0.8169047619047619.
+[I 2026-12-03 15:53:06,154] Trial 12 finished with value: 0.8109523809523809 and parameters: {'n_estimators': 408, 'max_depth': 2, 'learning_rate': 0.04527918715014767, 'min_child_weight': 4}. Best is trial 11 with value: 0.8169047619047619.
+[I 2026-12-03 15:53:06,188] Trial 13 finished with value: 0.819404761904762 and parameters: {'n_estimators': 434, 'max_depth': 2, 'learning_rate': 0.1366070260869238, 'min_child_weight': 4}. Best is trial 13 with value: 0.819404761904762.
+[I 2026-12-03 15:53:06,207] Trial 14 finished with value: 0.7982142857142857 and parameters: {'n_estimators': 483, 'max_depth': 3, 'learning_rate': 0.25786021617881394, 'min_child_weight': 9}. Best is trial 13 with value: 0.819404761904762.
+[I 2026-12-03 15:53:06,227] Trial 15 finished with value: 0.8120238095238095 and parameters: {'n_estimators': 413, 'max_depth': 2, 'learning_rate': 0.17454230851195593, 'min_child_weight': 5}. Best is trial 13 with value: 0.819404761904762.
+[I 2026-12-03 15:53:06,250] Trial 16 finished with value: 0.805595238095238 and parameters: {'n_estimators': 375, 'max_depth': 3, 'learning_rate': 0.29692913794891257, 'min_child_weight': 3}. Best is trial 13 with value: 0.819404761904762.
+[I 2026-12-03 15:53:06,287] Trial 17 finished with value: 0.8298809523809524 and parameters: {'n_estimators': 489, 'max_depth': 2, 'learning_rate': 0.11745963686871001, 'min_child_weight': 1}. Best is trial 17 with value: 0.8298809523809524.
+[I 2026-12-03 15:53:06,346] Trial 18 finished with value: 0.8292857142857143 and parameters: {'n_estimators': 441, 'max_depth': 3, 'learning_rate': 0.057506677921860025, 'min_child_weight': 1}. Best is trial 17 with value: 0.8298809523809524.
+[I 2026-12-03 15:53:06,421] Trial 19 finished with value: 0.8332142857142857 and parameters: {'n_estimators': 454, 'max_depth': 3, 'learning_rate': 0.05339308900686173, 'min_child_weight': 1}. Best is trial 19 with value: 0.8332142857142857.
+[I 2026-12-03 15:53:06,459] Trial 20 finished with value: 0.8047023809523809 and parameters: {'n_estimators': 450, 'max_depth': 3, 'learning_rate': 0.018501164255779353, 'min_child_weight': 1}. Best is trial 19 with value: 0.8332142857142857.
+[I 2026-12-03 15:53:06,503] Trial 21 finished with value: 0.830595238095238 and parameters: {'n_estimators': 490, 'max_depth': 3, 'learning_rate': 0.08224167877532651, 'min_child_weight': 1}. Best is trial 19 with value: 0.8332142857142857.
+[I 2026-12-03 15:53:06,547] Trial 22 finished with value: 0.8292857142857143 and parameters: {'n_estimators': 490, 'max_depth': 2, 'learning_rate': 0.14484213491410916, 'min_child_weight': 2}. Best is trial 19 with value: 0.8332142857142857.
+[I 2026-12-03 15:53:06,601] Trial 23 finished with value: 0.803452380952381 and parameters: {'n_estimators': 401, 'max_depth': 4, 'learning_rate': 0.09278385267262977, 'min_child_weight': 1}. Best is trial 19 with value: 0.8332142857142857.
+[I 2026-12-03 15:53:06,657] Trial 24 finished with value: 0.8288095238095239 and parameters: {'n_estimators': 498, 'max_depth': 2, 'learning_rate': 0.07734984143572388, 'min_child_weight': 1}. Best is trial 19 with value: 0.8332142857142857.
+[I 2026-12-03 15:53:06,696] Trial 25 finished with value: 0.8129761904761904 and parameters: {'n_estimators': 378, 'max_depth': 2, 'learning_rate': 0.04360093000625291, 'min_child_weight': 2}. Best is trial 19 with value: 0.8332142857142857.
+[I 2026-12-03 15:53:06,750] Trial 26 finished with value: 0.8115476190476191 and parameters: {'n_estimators': 470, 'max_depth': 3, 'learning_rate': 0.04419508888904275, 'min_child_weight': 3}. Best is trial 19 with value: 0.8332142857142857.
+[I 2026-12-03 15:53:06,799] Trial 27 finished with value: 0.8280952380952381 and parameters: {'n_estimators': 333, 'max_depth': 3, 'learning_rate': 0.06892839508930544, 'min_child_weight': 1}. Best is trial 19 with value: 0.8332142857142857.
+[I 2026-12-03 15:53:06,848] Trial 28 finished with value: 0.8051190476190476 and parameters: {'n_estimators': 496, 'max_depth': 4, 'learning_rate': 0.08111951217996816, 'min_child_weight': 1}. Best is trial 19 with value: 0.8332142857142857.
+[I 2026-12-03 15:53:06,877] Trial 29 finished with value: 0.8197619047619048 and parameters: {'n_estimators': 426, 'max_depth': 3, 'learning_rate': 0.2569111097966529, 'min_child_weight': 1}. Best is trial 19 with value: 0.8332142857142857.
+[I 2026-12-03 15:53:06,903] Trial 30 finished with value: 0.8035714285714286 and parameters: {'n_estimators': 495, 'max_depth': 4, 'learning_rate': 0.24153682722271308, 'min_child_weight': 1}. Best is trial 19 with value: 0.8332142857142857.
+[I 2026-12-03 15:53:06,935] Trial 31 finished with value: 0.8208333333333333 and parameters: {'n_estimators': 441, 'max_depth': 2, 'learning_rate': 0.09609457684788004, 'min_child_weight': 1}. Best is trial 19 with value: 0.8332142857142857.
+[I 2026-12-03 15:53:06,987] Trial 32 finished with value: 0.803452380952381 and parameters: {'n_estimators': 396, 'max_depth': 4, 'learning_rate': 0.05093514972167765, 'min_child_weight': 2}. Best is trial 19 with value: 0.8332142857142857.
+[I 2026-12-03 15:53:07,017] Trial 33 finished with value: 0.7948809523809525 and parameters: {'n_estimators': 452, 'max_depth': 3, 'learning_rate': 0.028239470341559884, 'min_child_weight': 3}. Best is trial 19 with value: 0.8332142857142857.
+[I 2026-12-03 15:53:07,045] Trial 34 finished with value: 0.824047619047619 and parameters: {'n_estimators': 407, 'max_depth': 3, 'learning_rate': 0.18015247482806995, 'min_child_weight': 1}. Best is trial 19 with value: 0.8332142857142857.
+[I 2026-12-03 15:53:07,074] Trial 35 finished with value: 0.8200000000000001 and parameters: {'n_estimators': 484, 'max_depth': 2, 'learning_rate': 0.07913310717061053, 'min_child_weight': 3}. Best is trial 19 with value: 0.8332142857142857.
+[I 2026-12-03 15:53:07,111] Trial 36 finished with value: 0.8129761904761905 and parameters: {'n_estimators': 345, 'max_depth': 3, 'learning_rate': 0.09413774415097902, 'min_child_weight': 3}. Best is trial 19 with value: 0.8332142857142857.
+[I 2026-12-03 15:53:07,147] Trial 37 finished with value: 0.8125 and parameters: {'n_estimators': 497, 'max_depth': 3, 'learning_rate': 0.19255003758341643, 'min_child_weight': 2}. Best is trial 19 with value: 0.8332142857142857.
+[I 2026-12-03 15:53:07,179] Trial 38 finished with value: 0.8063095238095238 and parameters: {'n_estimators': 427, 'max_depth': 4, 'learning_rate': 0.139185966538603, 'min_child_weight': 2}. Best is trial 19 with value: 0.8332142857142857.
+[I 2026-12-03 15:53:07,253] Trial 39 finished with value: 0.8067857142857143 and parameters: {'n_estimators': 489, 'max_depth': 4, 'learning_rate': 0.03195712538418804, 'min_child_weight': 2}. Best is trial 19 with value: 0.8332142857142857.
+[done] german_credit/xgboost seed=0 n_train=600: roc_auc=0.7656, accuracy=0.7350
+[done] german_credit/xgboost seed=1 n_train=600: roc_auc=0.8104, accuracy=0.7450
+[done] german_credit/xgboost seed=2 n_train=600: roc_auc=0.7599, accuracy=0.7350
+[done] german_credit/xgboost seed=3 n_train=600: roc_auc=0.7577, accuracy=0.7250
+[done] german_credit/xgboost seed=4 n_train=600: roc_auc=0.7888, accuracy=0.7650
+[done] german_credit/xgboost seed=5 n_train=600: roc_auc=0.7118, accuracy=0.7000
+[done] german_credit/xgboost seed=6 n_train=600: roc_auc=0.8010, accuracy=0.7550
+[done] german_credit/xgboost seed=7 n_train=600: roc_auc=0.7937, accuracy=0.7000
+[done] german_credit/xgboost seed=8 n_train=600: roc_auc=0.7113, accuracy=0.7100
+[done] german_credit/xgboost seed=9 n_train=600: roc_auc=0.8013, accuracy=0.7700
+[tune] german_credit/lightgbm with 40 trials
+[I 2026-12-03 15:53:11,186] A new study created in memory with name: no-name-c49fd68c-fdcd-49cb-afba-712495d81e04
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,216] Trial 0 finished with value: 0.7927380952380952 and parameters: {'n_estimators': 320, 'num_leaves': 48, 'learning_rate': 0.07768811685516967, 'min_child_samples': 30}. Best is trial 0 with value: 0.7927380952380952.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,245] Trial 1 finished with value: 0.7971428571428572 and parameters: {'n_estimators': 269, 'num_leaves': 44, 'learning_rate': 0.04429649570464297, 'min_child_samples': 46}. Best is trial 1 with value: 0.7971428571428572.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,273] Trial 2 finished with value: 0.7895238095238095 and parameters: {'n_estimators': 486, 'num_leaves': 29, 'learning_rate': 0.1477317633429356, 'min_child_samples': 29}. Best is trial 1 with value: 0.7971428571428572.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,305] Trial 3 finished with value: 0.7597619047619049 and parameters: {'n_estimators': 327, 'num_leaves': 60, 'learning_rate': 0.012732945242475176, 'min_child_samples': 9}. Best is trial 1 with value: 0.7971428571428572.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,323] Trial 4 finished with value: 0.7949999999999999 and parameters: {'n_estimators': 108, 'num_leaves': 55, 'learning_rate': 0.1410690937355148, 'min_child_samples': 45}. Best is trial 1 with value: 0.7971428571428572.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,344] Trial 5 finished with value: 0.791904761904762 and parameters: {'n_estimators': 492, 'num_leaves': 53, 'learning_rate': 0.048046413497514796, 'min_child_samples': 40}. Best is trial 1 with value: 0.7971428571428572.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,374] Trial 6 finished with value: 0.7930952380952381 and parameters: {'n_estimators': 147, 'num_leaves': 44, 'learning_rate': 0.01628359108363256, 'min_child_samples': 48}. Best is trial 1 with value: 0.7971428571428572.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,419] Trial 7 finished with value: 0.7911904761904762 and parameters: {'n_estimators': 309, 'num_leaves': 31, 'learning_rate': 0.024591256383397347, 'min_child_samples': 40}. Best is trial 1 with value: 0.7971428571428572.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,465] Trial 8 finished with value: 0.7788095238095238 and parameters: {'n_estimators': 282, 'num_leaves': 40, 'learning_rate': 0.010659941309425505, 'min_child_samples': 33}. Best is trial 1 with value: 0.7971428571428572.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,485] Trial 9 finished with value: 0.7921428571428571 and parameters: {'n_estimators': 345, 'num_leaves': 43, 'learning_rate': 0.247759517096838, 'min_child_samples': 36}. Best is trial 1 with value: 0.7971428571428572.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,506] Trial 10 finished with value: 0.7742261904761905 and parameters: {'n_estimators': 218, 'num_leaves': 50, 'learning_rate': 0.025081949394912047, 'min_child_samples': 17}. Best is trial 1 with value: 0.7971428571428572.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,521] Trial 11 finished with value: 0.7910714285714285 and parameters: {'n_estimators': 219, 'num_leaves': 51, 'learning_rate': 0.15006860114570308, 'min_child_samples': 49}. Best is trial 1 with value: 0.7971428571428572.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,540] Trial 12 finished with value: 0.7961904761904761 and parameters: {'n_estimators': 283, 'num_leaves': 62, 'learning_rate': 0.14749613922497234, 'min_child_samples': 40}. Best is trial 1 with value: 0.7971428571428572.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,565] Trial 13 finished with value: 0.7973809523809524 and parameters: {'n_estimators': 235, 'num_leaves': 63, 'learning_rate': 0.027946645030532572, 'min_child_samples': 50}. Best is trial 13 with value: 0.7973809523809524.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,588] Trial 14 finished with value: 0.7963095238095238 and parameters: {'n_estimators': 335, 'num_leaves': 56, 'learning_rate': 0.03421051713350766, 'min_child_samples': 50}. Best is trial 13 with value: 0.7973809523809524.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,636] Trial 15 finished with value: 0.79 and parameters: {'n_estimators': 204, 'num_leaves': 33, 'learning_rate': 0.032810184704845806, 'min_child_samples': 32}. Best is trial 13 with value: 0.7973809523809524.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,669] Trial 16 finished with value: 0.7914285714285714 and parameters: {'n_estimators': 279, 'num_leaves': 63, 'learning_rate': 0.032732591417532715, 'min_child_samples': 42}. Best is trial 13 with value: 0.7973809523809524.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,693] Trial 17 finished with value: 0.7975000000000001 and parameters: {'n_estimators': 215, 'num_leaves': 36, 'learning_rate': 0.0777584432592624, 'min_child_samples': 42}. Best is trial 17 with value: 0.7975000000000001.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,715] Trial 18 finished with value: 0.8023809523809524 and parameters: {'n_estimators': 225, 'num_leaves': 25, 'learning_rate': 0.08765648737867233, 'min_child_samples': 45}. Best is trial 18 with value: 0.8023809523809524.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,745] Trial 19 finished with value: 0.7840476190476191 and parameters: {'n_estimators': 221, 'num_leaves': 34, 'learning_rate': 0.07250793103180295, 'min_child_samples': 36}. Best is trial 18 with value: 0.8023809523809524.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,768] Trial 20 finished with value: 0.7914285714285714 and parameters: {'n_estimators': 193, 'num_leaves': 20, 'learning_rate': 0.09280276654521116, 'min_child_samples': 50}. Best is trial 18 with value: 0.8023809523809524.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,791] Trial 21 finished with value: 0.7934523809523809 and parameters: {'n_estimators': 111, 'num_leaves': 15, 'learning_rate': 0.10958493179907955, 'min_child_samples': 39}. Best is trial 18 with value: 0.8023809523809524.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,816] Trial 22 finished with value: 0.7957142857142857 and parameters: {'n_estimators': 214, 'num_leaves': 21, 'learning_rate': 0.04825432427470104, 'min_child_samples': 44}. Best is trial 18 with value: 0.8023809523809524.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,846] Trial 23 finished with value: 0.7947619047619049 and parameters: {'n_estimators': 141, 'num_leaves': 57, 'learning_rate': 0.015373770869472633, 'min_child_samples': 46}. Best is trial 18 with value: 0.8023809523809524.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,864] Trial 24 finished with value: 0.8005952380952381 and parameters: {'n_estimators': 226, 'num_leaves': 36, 'learning_rate': 0.20518213812864494, 'min_child_samples': 47}. Best is trial 18 with value: 0.8023809523809524.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,892] Trial 25 finished with value: 0.7880952380952381 and parameters: {'n_estimators': 156, 'num_leaves': 33, 'learning_rate': 0.07885409793037018, 'min_child_samples': 41}. Best is trial 18 with value: 0.8023809523809524.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,914] Trial 26 finished with value: 0.8003571428571428 and parameters: {'n_estimators': 153, 'num_leaves': 44, 'learning_rate': 0.15533353036823566, 'min_child_samples': 45}. Best is trial 18 with value: 0.8023809523809524.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,931] Trial 27 finished with value: 0.7801190476190475 and parameters: {'n_estimators': 260, 'num_leaves': 34, 'learning_rate': 0.15718986595029993, 'min_child_samples': 50}. Best is trial 18 with value: 0.8023809523809524.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,947] Trial 28 finished with value: 0.8036904761904762 and parameters: {'n_estimators': 151, 'num_leaves': 42, 'learning_rate': 0.2822296788977626, 'min_child_samples': 47}. Best is trial 28 with value: 0.8036904761904762.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,964] Trial 29 finished with value: 0.7861904761904763 and parameters: {'n_estimators': 170, 'num_leaves': 28, 'learning_rate': 0.21027071477093187, 'min_child_samples': 50}. Best is trial 28 with value: 0.8036904761904762.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,981] Trial 30 finished with value: 0.7872619047619048 and parameters: {'n_estimators': 109, 'num_leaves': 45, 'learning_rate': 0.2240671618478751, 'min_child_samples': 48}. Best is trial 28 with value: 0.8036904761904762.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:11,995] Trial 31 finished with value: 0.7897619047619049 and parameters: {'n_estimators': 171, 'num_leaves': 49, 'learning_rate': 0.23740164152720417, 'min_child_samples': 44}. Best is trial 28 with value: 0.8036904761904762.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:12,015] Trial 32 finished with value: 0.7895238095238096 and parameters: {'n_estimators': 167, 'num_leaves': 34, 'learning_rate': 0.1901975076798823, 'min_child_samples': 41}. Best is trial 28 with value: 0.8036904761904762.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:12,029] Trial 33 finished with value: 0.7967857142857142 and parameters: {'n_estimators': 269, 'num_leaves': 27, 'learning_rate': 0.22018676452134234, 'min_child_samples': 44}. Best is trial 28 with value: 0.8036904761904762.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:12,050] Trial 34 finished with value: 0.8048809523809524 and parameters: {'n_estimators': 141, 'num_leaves': 40, 'learning_rate': 0.10073769765669233, 'min_child_samples': 45}. Best is trial 34 with value: 0.8048809523809524.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:12,070] Trial 35 finished with value: 0.7886904761904762 and parameters: {'n_estimators': 132, 'num_leaves': 43, 'learning_rate': 0.1129333255756517, 'min_child_samples': 40}. Best is trial 34 with value: 0.8048809523809524.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:12,085] Trial 36 finished with value: 0.7905952380952381 and parameters: {'n_estimators': 193, 'num_leaves': 37, 'learning_rate': 0.2554665308315008, 'min_child_samples': 46}. Best is trial 34 with value: 0.8048809523809524.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:12,101] Trial 37 finished with value: 0.7980952380952381 and parameters: {'n_estimators': 101, 'num_leaves': 37, 'learning_rate': 0.12723070799570632, 'min_child_samples': 49}. Best is trial 34 with value: 0.8048809523809524.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:12,128] Trial 38 finished with value: 0.7851190476190476 and parameters: {'n_estimators': 201, 'num_leaves': 45, 'learning_rate': 0.07094736480187215, 'min_child_samples': 43}. Best is trial 34 with value: 0.8048809523809524.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[I 2026-12-03 15:53:12,147] Trial 39 finished with value: 0.7894047619047619 and parameters: {'n_estimators': 147, 'num_leaves': 58, 'learning_rate': 0.21138235369374533, 'min_child_samples': 40}. Best is trial 34 with value: 0.8048809523809524.
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] german_credit/lightgbm seed=0 n_train=600: roc_auc=0.7582, accuracy=0.7300
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] german_credit/lightgbm seed=1 n_train=600: roc_auc=0.8021, accuracy=0.7600
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] german_credit/lightgbm seed=2 n_train=600: roc_auc=0.7663, accuracy=0.7550
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] german_credit/lightgbm seed=3 n_train=600: roc_auc=0.7651, accuracy=0.7500
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] german_credit/lightgbm seed=4 n_train=600: roc_auc=0.7785, accuracy=0.7650
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] german_credit/lightgbm seed=5 n_train=600: roc_auc=0.7036, accuracy=0.6900
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] german_credit/lightgbm seed=6 n_train=600: roc_auc=0.7890, accuracy=0.7450
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] german_credit/lightgbm seed=7 n_train=600: roc_auc=0.8018, accuracy=0.7650
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] german_credit/lightgbm seed=8 n_train=600: roc_auc=0.7082, accuracy=0.7550
+/home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/.venv/lib/python3.11/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[done] german_credit/lightgbm seed=9 n_train=600: roc_auc=0.7790, accuracy=0.7400
+[tune] german_credit/catboost with 40 trials
+[I 2026-12-03 15:53:16,175] A new study created in memory with name: no-name-145feaa5-05a0-49ba-bda3-930ba5942e74
+[I 2026-12-03 15:53:16,327] Trial 0 finished with value: 0.8213095238095238 and parameters: {'iterations': 320, 'depth': 7, 'learning_rate': 0.07768811685516967, 'l2_leaf_reg': 1.2296071107325712}. Best is trial 0 with value: 0.8213095238095238.
+[I 2026-12-03 15:53:16,447] Trial 1 finished with value: 0.8173809523809524 and parameters: {'iterations': 269, 'depth': 6, 'learning_rate': 0.04429649570464297, 'l2_leaf_reg': 6.074996073425697}. Best is trial 0 with value: 0.8213095238095238.
+[I 2026-12-03 15:53:16,507] Trial 2 finished with value: 0.8230952380952381 and parameters: {'iterations': 486, 'depth': 5, 'learning_rate': 0.1477317633429356, 'l2_leaf_reg': 1.1423254155608376}. Best is trial 2 with value: 0.8230952380952381.
+[I 2026-12-03 15:53:16,798] Trial 3 finished with value: 0.8082142857142857 and parameters: {'iterations': 327, 'depth': 8, 'learning_rate': 0.012732945242475176, 'l2_leaf_reg': 0.1493683554419846}. Best is trial 2 with value: 0.8230952380952381.
+[I 2026-12-03 15:53:16,895] Trial 4 finished with value: 0.8233333333333333 and parameters: {'iterations': 108, 'depth': 7, 'learning_rate': 0.1410690937355148, 'l2_leaf_reg': 5.49571618641162}. Best is trial 4 with value: 0.8233333333333333.
+[I 2026-12-03 15:53:16,945] Trial 5 finished with value: 0.8120833333333333 and parameters: {'iterations': 492, 'depth': 7, 'learning_rate': 0.048046413497514796, 'l2_leaf_reg': 3.639639356786391}. Best is trial 4 with value: 0.8233333333333333.
+[I 2026-12-03 15:53:17,020] Trial 6 finished with value: 0.8065476190476191 and parameters: {'iterations': 147, 'depth': 6, 'learning_rate': 0.01628359108363256, 'l2_leaf_reg': 7.750644796341918}. Best is trial 4 with value: 0.8233333333333333.
+[I 2026-12-03 15:53:17,121] Trial 7 finished with value: 0.8234523809523809 and parameters: {'iterations': 309, 'depth': 5, 'learning_rate': 0.024591256383397347, 'l2_leaf_reg': 3.535634629148812}. Best is trial 7 with value: 0.8234523809523809.
+[I 2026-12-03 15:53:17,259] Trial 8 finished with value: 0.8102380952380953 and parameters: {'iterations': 282, 'depth': 6, 'learning_rate': 0.010659941309425505, 'l2_leaf_reg': 1.7189806743319385}. Best is trial 7 with value: 0.8234523809523809.
+[I 2026-12-03 15:53:17,313] Trial 9 finished with value: 0.8277380952380953 and parameters: {'iterations': 345, 'depth': 6, 'learning_rate': 0.247759517096838, 'l2_leaf_reg': 2.3101522250182382}. Best is trial 9 with value: 0.8277380952380953.
+[I 2026-12-03 15:53:17,453] Trial 10 finished with value: 0.7961904761904762 and parameters: {'iterations': 167, 'depth': 7, 'learning_rate': 0.2611999878379712, 'l2_leaf_reg': 0.17820513516325365}. Best is trial 9 with value: 0.8277380952380953.
+[I 2026-12-03 15:53:17,533] Trial 11 finished with value: 0.8313095238095238 and parameters: {'iterations': 271, 'depth': 4, 'learning_rate': 0.029500324363431803, 'l2_leaf_reg': 1.7743945243543346}. Best is trial 11 with value: 0.8313095238095238.
+[I 2026-12-03 15:53:17,597] Trial 12 finished with value: 0.8061904761904762 and parameters: {'iterations': 195, 'depth': 4, 'learning_rate': 0.01870807953698541, 'l2_leaf_reg': 1.8964161003637554}. Best is trial 11 with value: 0.8313095238095238.
+[I 2026-12-03 15:53:17,643] Trial 13 finished with value: 0.8134523809523809 and parameters: {'iterations': 258, 'depth': 3, 'learning_rate': 0.17198879443857684, 'l2_leaf_reg': 1.3233447978631572}. Best is trial 11 with value: 0.8313095238095238.
+[I 2026-12-03 15:53:17,753] Trial 14 finished with value: 0.7880952380952382 and parameters: {'iterations': 359, 'depth': 8, 'learning_rate': 0.2322699003143479, 'l2_leaf_reg': 6.922941231004378}. Best is trial 11 with value: 0.8313095238095238.
+[I 2026-12-03 15:53:17,862] Trial 15 finished with value: 0.8288095238095238 and parameters: {'iterations': 218, 'depth': 6, 'learning_rate': 0.055598728397167986, 'l2_leaf_reg': 2.3389627202301515}. Best is trial 11 with value: 0.8313095238095238.
+[I 2026-12-03 15:53:17,932] Trial 16 finished with value: 0.8240476190476189 and parameters: {'iterations': 212, 'depth': 4, 'learning_rate': 0.05121284868833695, 'l2_leaf_reg': 0.6822558674508247}. Best is trial 11 with value: 0.8313095238095238.
+[I 2026-12-03 15:53:18,001] Trial 17 finished with value: 0.8214285714285714 and parameters: {'iterations': 363, 'depth': 5, 'learning_rate': 0.03554602086391562, 'l2_leaf_reg': 0.8761054319445769}. Best is trial 11 with value: 0.8313095238095238.
+[I 2026-12-03 15:53:18,084] Trial 18 finished with value: 0.8134523809523809 and parameters: {'iterations': 138, 'depth': 7, 'learning_rate': 0.06246407629828918, 'l2_leaf_reg': 1.3466719142878505}. Best is trial 11 with value: 0.8313095238095238.
+[I 2026-12-03 15:53:18,131] Trial 19 finished with value: 0.8092857142857143 and parameters: {'iterations': 102, 'depth': 5, 'learning_rate': 0.11683494264443398, 'l2_leaf_reg': 3.832880751252912}. Best is trial 11 with value: 0.8313095238095238.
+[I 2026-12-03 15:53:18,184] Trial 20 finished with value: 0.809047619047619 and parameters: {'iterations': 210, 'depth': 4, 'learning_rate': 0.13394455141366976, 'l2_leaf_reg': 4.454161771169653}. Best is trial 11 with value: 0.8313095238095238.
+[I 2026-12-03 15:53:18,329] Trial 21 finished with value: 0.8275000000000001 and parameters: {'iterations': 233, 'depth': 7, 'learning_rate': 0.030765592208779544, 'l2_leaf_reg': 2.3743758091631912}. Best is trial 11 with value: 0.8313095238095238.
+[I 2026-12-03 15:53:18,455] Trial 22 finished with value: 0.8233333333333333 and parameters: {'iterations': 313, 'depth': 7, 'learning_rate': 0.24860177457464938, 'l2_leaf_reg': 2.703944963202443}. Best is trial 11 with value: 0.8313095238095238.
+[I 2026-12-03 15:53:18,544] Trial 23 finished with value: 0.8298809523809524 and parameters: {'iterations': 360, 'depth': 7, 'learning_rate': 0.13098817980471789, 'l2_leaf_reg': 3.178909730691956}. Best is trial 11 with value: 0.8313095238095238.
+[I 2026-12-03 15:53:18,680] Trial 24 finished with value: 0.8079761904761904 and parameters: {'iterations': 423, 'depth': 8, 'learning_rate': 0.19370010599778262, 'l2_leaf_reg': 2.676860069907321}. Best is trial 11 with value: 0.8313095238095238.
+[I 2026-12-03 15:53:18,824] Trial 25 finished with value: 0.8364285714285715 and parameters: {'iterations': 229, 'depth': 7, 'learning_rate': 0.08182030493037822, 'l2_leaf_reg': 3.492495632102034}. Best is trial 25 with value: 0.8364285714285715.
+[I 2026-12-03 15:53:19,008] Trial 26 finished with value: 0.8216666666666667 and parameters: {'iterations': 319, 'depth': 8, 'learning_rate': 0.06073980420497928, 'l2_leaf_reg': 2.356530363195458}. Best is trial 25 with value: 0.8364285714285715.
+[I 2026-12-03 15:53:19,064] Trial 27 finished with value: 0.8173809523809523 and parameters: {'iterations': 332, 'depth': 6, 'learning_rate': 0.10017988643495888, 'l2_leaf_reg': 2.5275154992585596}. Best is trial 25 with value: 0.8364285714285715.
+[I 2026-12-03 15:53:19,173] Trial 28 finished with value: 0.830595238095238 and parameters: {'iterations': 257, 'depth': 7, 'learning_rate': 0.11531127862573198, 'l2_leaf_reg': 2.9654067098599857}. Best is trial 25 with value: 0.8364285714285715.
+[I 2026-12-03 15:53:19,295] Trial 29 finished with value: 0.814047619047619 and parameters: {'iterations': 204, 'depth': 7, 'learning_rate': 0.1697415120466823, 'l2_leaf_reg': 1.8007139361085214}. Best is trial 25 with value: 0.8364285714285715.
+[I 2026-12-03 15:53:19,437] Trial 30 finished with value: 0.82 and parameters: {'iterations': 163, 'depth': 7, 'learning_rate': 0.043640740579856396, 'l2_leaf_reg': 4.259594031489443}. Best is trial 25 with value: 0.8364285714285715.
+[I 2026-12-03 15:53:19,535] Trial 31 finished with value: 0.8353571428571428 and parameters: {'iterations': 288, 'depth': 7, 'learning_rate': 0.12546909343678178, 'l2_leaf_reg': 4.478912171821732}. Best is trial 25 with value: 0.8364285714285715.
+[I 2026-12-03 15:53:19,627] Trial 32 finished with value: 0.8238095238095238 and parameters: {'iterations': 260, 'depth': 7, 'learning_rate': 0.0768477727343594, 'l2_leaf_reg': 3.7676926367104064}. Best is trial 25 with value: 0.8364285714285715.
+[I 2026-12-03 15:53:19,798] Trial 33 finished with value: 0.8182142857142857 and parameters: {'iterations': 343, 'depth': 7, 'learning_rate': 0.08235154898653832, 'l2_leaf_reg': 5.319575292313341}. Best is trial 25 with value: 0.8364285714285715.
+[I 2026-12-03 15:53:19,892] Trial 34 finished with value: 0.7894047619047619 and parameters: {'iterations': 216, 'depth': 8, 'learning_rate': 0.11612946108011163, 'l2_leaf_reg': 7.924106748308578}. Best is trial 25 with value: 0.8364285714285715.
+[I 2026-12-03 15:53:19,948] Trial 35 finished with value: 0.8146428571428572 and parameters: {'iterations': 264, 'depth': 7, 'learning_rate': 0.13925810233655678, 'l2_leaf_reg': 2.42038855603178}. Best is trial 25 with value: 0.8364285714285715.
+[I 2026-12-03 15:53:20,009] Trial 36 finished with value: 0.810595238095238 and parameters: {'iterations': 227, 'depth': 6, 'learning_rate': 0.1987131923094839, 'l2_leaf_reg': 3.689368266852708}. Best is trial 25 with value: 0.8364285714285715.
+[I 2026-12-03 15:53:20,086] Trial 37 finished with value: 0.7908333333333334 and parameters: {'iterations': 263, 'depth': 7, 'learning_rate': 0.2842055712822779, 'l2_leaf_reg': 7.619167862984377}. Best is trial 25 with value: 0.8364285714285715.
+[I 2026-12-03 15:53:20,304] Trial 38 finished with value: 0.8 and parameters: {'iterations': 300, 'depth': 8, 'learning_rate': 0.11067577004322553, 'l2_leaf_reg': 2.614279026445999}. Best is trial 25 with value: 0.8364285714285715.
+[I 2026-12-03 15:53:20,354] Trial 39 finished with value: 0.8101190476190476 and parameters: {'iterations': 270, 'depth': 6, 'learning_rate': 0.09432910154016827, 'l2_leaf_reg': 2.3945695059789265}. Best is trial 25 with value: 0.8364285714285715.
+[done] german_credit/catboost seed=0 n_train=600: roc_auc=0.7794, accuracy=0.7150
+[done] german_credit/catboost seed=1 n_train=600: roc_auc=0.8206, accuracy=0.7750
+[done] german_credit/catboost seed=2 n_train=600: roc_auc=0.7761, accuracy=0.7500
+[done] german_credit/catboost seed=3 n_train=600: roc_auc=0.7631, accuracy=0.7600
+[done] german_credit/catboost seed=4 n_train=600: roc_auc=0.7923, accuracy=0.7500
+[done] german_credit/catboost seed=5 n_train=600: roc_auc=0.7204, accuracy=0.6900
+[done] german_credit/catboost seed=6 n_train=600: roc_auc=0.8126, accuracy=0.7800
+[done] german_credit/catboost seed=7 n_train=600: roc_auc=0.8046, accuracy=0.7650
+[done] german_credit/catboost seed=8 n_train=600: roc_auc=0.7193, accuracy=0.7500
+[done] german_credit/catboost seed=9 n_train=600: roc_auc=0.6762, accuracy=0.6900
+Wrote 200 rows to /home/huannm/NCS/HK1-2026/ML/tabular-dl-vs-gbdt/results/full_gbdt.csv

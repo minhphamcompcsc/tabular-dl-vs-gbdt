@@ -1,0 +1,241 @@
+dataset,model,seed,n_trials,n_train,metric_name,metric_value,train_time_s,n_params,hardware,git_commit
+adult,xgboost,0,5,29304,roc_auc,0.9308962673303832,0.3784,5512,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,0,5,29304,accuracy,0.8793121097348756,0.3784,5512,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,1,5,29304,roc_auc,0.9295784404430656,0.4188,5887,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,1,5,29304,accuracy,0.8752175248234211,0.4188,5887,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,2,5,29304,roc_auc,0.9335176754168,0.3288,4573,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,2,5,29304,accuracy,0.8767529941652165,0.3288,4573,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,3,5,29304,roc_auc,0.9284893503839542,0.4457,6576,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,3,5,29304,accuracy,0.8760364418057119,0.4457,6576,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,4,5,29304,roc_auc,0.927172070300831,0.4706,6694,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,4,5,29304,accuracy,0.8739891493499846,0.4706,6694,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,5,5,29304,roc_auc,0.9237646455747596,0.4041,5773,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,5,5,29304,accuracy,0.8685638243423073,0.4041,5773,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,6,5,29304,roc_auc,0.924835057953762,0.4508,6377,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,6,5,29304,accuracy,0.8672330842460846,0.4508,6377,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,7,5,29304,roc_auc,0.9288745883283896,0.2906,4037,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,7,5,29304,accuracy,0.8686661889650936,0.2906,4037,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,8,5,29304,roc_auc,0.9270959494011576,0.2979,4012,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,8,5,29304,accuracy,0.8759340771829256,0.2979,4012,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,9,5,29304,roc_auc,0.9277370053709986,0.4285,5765,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,9,5,29304,accuracy,0.8720442215170437,0.4285,5765,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,0,5,29304,roc_auc,0.9299292297232628,0.638,14647,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,0,5,29304,accuracy,0.8776742757702938,0.638,14647,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,1,5,29304,roc_auc,0.9316246105171284,0.9127,22932,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,1,5,29304,accuracy,0.878288463507012,0.9127,22932,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,2,5,29304,roc_auc,0.9336847384877284,0.5751,12789,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,2,5,29304,accuracy,0.8775719111475074,0.5751,12789,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,3,5,29304,roc_auc,0.9269763719576248,0.6664,15498,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,3,5,29304,accuracy,0.8728631384993346,0.6664,15498,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,4,5,29304,roc_auc,0.926194211726498,0.4957,10647,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,4,5,29304,accuracy,0.8736820554816256,0.4957,10647,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,5,5,29304,roc_auc,0.9234449665752986,0.5911,12978,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,5,5,29304,accuracy,0.8696898351929573,0.5911,12978,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,6,5,29304,roc_auc,0.9252453049952922,0.8357,20475,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,6,5,29304,accuracy,0.8667212611321528,0.8357,20475,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,7,5,29304,roc_auc,0.9294335085524204,0.754,18459,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,7,5,29304,accuracy,0.8723513153854028,0.754,18459,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,8,5,29304,roc_auc,0.928885380516434,0.7322,17640,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,8,5,29304,accuracy,0.8746033370867028,0.7322,17640,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,9,5,29304,roc_auc,0.9273681139940548,0.5744,12978,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,9,5,29304,accuracy,0.8713276691575391,0.5744,12978,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,0,15,29304,roc_auc,0.930094048019078,0.5985,10312,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,0,15,29304,accuracy,0.8784931927525848,0.5985,10312,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,1,15,29304,roc_auc,0.9292986493706168,0.5801,9663,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,1,15,29304,accuracy,0.8741938785955574,0.5801,9663,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,2,15,29304,roc_auc,0.9333220058527618,0.5159,9224,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,2,15,29304,accuracy,0.8759340771829256,0.5159,9224,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,3,15,29304,roc_auc,0.9281993714859916,0.4742,8823,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,3,15,29304,accuracy,0.8754222540689938,0.4742,8823,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,4,15,29304,roc_auc,0.9263404962380446,0.6769,7992,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,4,15,29304,accuracy,0.872965503122121,0.6769,7992,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,5,15,29304,roc_auc,0.9233196332981424,0.5808,10784,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,5,15,29304,accuracy,0.8681543658511618,0.5808,10784,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,6,15,29304,roc_auc,0.925021921092356,0.5872,10276,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,6,15,29304,accuracy,0.8687685535878801,0.5872,10276,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,7,15,29304,roc_auc,0.9288497519063036,0.6136,11384,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,7,15,29304,accuracy,0.8722489507626164,0.6136,11384,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,8,15,29304,roc_auc,0.9268687378688611,0.6788,8343,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,8,15,29304,accuracy,0.8757293479373528,0.6788,8343,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,9,15,29304,roc_auc,0.9278196879210032,0.5343,9546,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,9,15,29304,accuracy,0.8721465861398301,0.5343,9546,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,0,15,29304,roc_auc,0.9309855690890552,0.8657,23751,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,0,15,29304,accuracy,0.8786979219981574,0.8657,23751,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,1,15,29304,roc_auc,0.9315911403446062,0.8736,23971,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,1,15,29304,accuracy,0.8791073804893029,0.8736,23971,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,2,15,29304,roc_auc,0.9336650535367352,0.7644,18648,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,2,15,29304,accuracy,0.8765482649196438,0.7644,18648,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,3,15,29304,roc_auc,0.9273581851810536,0.8773,22302,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,3,15,29304,accuracy,0.8748080663322756,0.8773,22302,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,4,15,29304,roc_auc,0.926764068034414,0.8715,23688,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,4,15,29304,accuracy,0.8735796908588391,0.8715,23688,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,5,15,29304,roc_auc,0.9234546651549544,0.8739,22554,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,5,15,29304,accuracy,0.8682567304739482,0.8739,22554,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,6,15,29304,roc_auc,0.9253191523406846,0.8637,24507,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,6,15,29304,accuracy,0.8696898351929573,0.8637,24507,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,7,15,29304,roc_auc,0.9292395657384696,0.865,24522,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,7,15,29304,accuracy,0.8717371276486846,0.865,24522,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,8,15,29304,roc_auc,0.9290454214703416,0.8626,24066,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,8,15,29304,accuracy,0.8747057017094892,0.8626,24066,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,9,15,29304,roc_auc,0.927577655117126,0.8533,24129,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,9,15,29304,accuracy,0.8723513153854028,0.8533,24129,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,0,40,29304,roc_auc,0.9301883285738344,0.5547,12622,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,0,40,29304,accuracy,0.8795168389804484,0.5547,12622,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,1,40,29304,roc_auc,0.9292281691878944,0.5696,12907,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,1,40,29304,accuracy,0.8750127955778483,0.5696,12907,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,2,40,29304,roc_auc,0.9333725708511462,0.5002,10300,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,2,40,29304,accuracy,0.8776742757702938,0.5002,10300,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,3,40,29304,roc_auc,0.9279343441267875,0.5757,12904,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,3,40,29304,accuracy,0.8748080663322756,0.5757,12904,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,4,40,29304,roc_auc,0.9262846646518949,0.9096,11511,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,4,40,29304,accuracy,0.8723513153854028,0.9096,11511,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,5,40,29304,roc_auc,0.923496538844567,0.5892,13271,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,5,40,29304,accuracy,0.8679496366055891,0.5892,13271,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,6,40,29304,roc_auc,0.924615875809371,0.5626,12410,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,6,40,29304,accuracy,0.8667212611321528,0.5626,12410,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,7,40,29304,roc_auc,0.92886448684038,0.5442,11607,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,7,40,29304,accuracy,0.870713481420821,0.5442,11607,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,8,40,29304,roc_auc,0.9267907175440918,0.6766,9393,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,8,40,29304,accuracy,0.8748080663322756,0.6766,9393,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,9,40,29304,roc_auc,0.9276361056075748,0.5803,12265,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,xgboost,9,40,29304,accuracy,0.872965503122121,0.5803,12265,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,0,40,29304,roc_auc,0.930438908790643,0.8986,22120,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,0,40,29304,accuracy,0.8779813696386529,0.8986,22120,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,1,40,29304,roc_auc,0.9315746211021064,1.0087,27783,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,1,40,29304,accuracy,0.8777766403930801,1.0087,27783,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,2,40,29304,roc_auc,0.9338140145109172,0.8404,20947,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,2,40,29304,accuracy,0.8770600880335756,0.8404,20947,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,3,40,29304,roc_auc,0.9270877185590756,1.0031,27342,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,3,40,29304,accuracy,0.874091513972771,1.0031,27342,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,4,40,29304,roc_auc,0.926801998977994,0.9751,24507,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,4,40,29304,accuracy,0.8735796908588391,0.9751,24507,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,5,40,29304,roc_auc,0.9233410737783908,0.9264,22617,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,5,40,29304,accuracy,0.8699969290613164,0.9264,22617,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,6,40,29304,roc_auc,0.9251720332332624,0.9352,23247,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,6,40,29304,accuracy,0.86764254273723,0.9352,23247,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,7,40,29304,roc_auc,0.9296897870445164,1.0142,26901,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,7,40,29304,accuracy,0.8714300337803256,1.0142,26901,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,8,40,29304,roc_auc,0.9281835141643584,0.9704,24507,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,8,40,29304,accuracy,0.872965503122121,0.9704,24507,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,9,40,29304,roc_auc,0.9278774764905854,1.0085,25326,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,catboost,9,40,29304,accuracy,0.8715323984031119,1.0085,25326,CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores),a4ee26d
+adult,mlp,0,5,29304,roc_auc,0.9150502846892868,4.1407,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,0,5,29304,accuracy,0.8636503224485618,4.1407,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,1,5,29304,roc_auc,0.9167797975765408,4.7041,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,1,5,29304,accuracy,0.8650834271675709,4.7041,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,2,5,29304,roc_auc,0.9174188677837818,5.6936,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,2,5,29304,accuracy,0.8573037158358071,5.6936,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,3,5,29304,roc_auc,0.9109942062929912,4.3482,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,3,5,29304,accuracy,0.8580202681953117,4.3482,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,4,5,29304,roc_auc,0.912251884718941,4.3491,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,4,5,29304,accuracy,0.8595557375371071,4.3491,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,5,5,29304,roc_auc,0.909201609469221,5.2896,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,5,5,29304,accuracy,0.8523902139420616,5.2896,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,6,5,29304,roc_auc,0.9088272500503348,4.3955,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,6,5,29304,accuracy,0.8512642030914116,4.3955,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,7,5,29304,roc_auc,0.91211912641641,4.5882,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,7,5,29304,accuracy,0.8573037158358071,4.5882,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,8,5,29304,roc_auc,0.9116858848195528,5.107,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,8,5,29304,accuracy,0.8577131743269526,5.107,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,9,5,29304,roc_auc,0.9102253995958712,5.1263,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,9,5,29304,accuracy,0.8578155389497389,5.1263,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,0,5,29304,roc_auc,0.9198543624441526,274.9741,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,0,5,29304,accuracy,0.8649810625447846,274.9741,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,1,5,29304,roc_auc,0.9172148234818212,78.6326,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,1,5,29304,accuracy,0.8649810625447846,78.6326,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,2,5,29304,roc_auc,0.9190385593654952,111.6585,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,2,5,29304,accuracy,0.8603746545193981,111.6585,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,3,5,29304,roc_auc,0.911469609371142,54.2725,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,3,5,29304,accuracy,0.8593510082915344,54.2725,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,4,5,29304,roc_auc,0.9137768640583762,169.6091,137455,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,4,5,29304,accuracy,0.8605793837649708,169.6091,137455,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,5,5,29304,roc_auc,0.9101145422402784,162.8203,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,5,5,29304,accuracy,0.8525949431876344,162.8203,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,6,5,29304,roc_auc,0.9106262358494268,97.2656,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,6,5,29304,accuracy,0.852492578564848,97.2656,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,7,5,29304,roc_auc,0.9153491851293664,122.8348,137455,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,7,5,29304,accuracy,0.8611935715016891,122.8348,137455,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,8,5,29304,roc_auc,0.9151565373779804,183.525,137455,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,8,5,29304,accuracy,0.8627290408434845,183.525,137455,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,9,5,29304,roc_auc,0.9127858821833812,94.8316,137455,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,9,5,29304,accuracy,0.8581226328180981,94.8316,137455,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,0,15,29304,roc_auc,0.9161115165136592,10.6649,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,0,15,29304,accuracy,0.8626266762206981,10.6649,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,1,15,29304,roc_auc,0.9151292547266042,9.3803,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,1,15,29304,accuracy,0.8620124884839799,9.3803,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,2,15,29304,roc_auc,0.9171423287573306,9.593,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,2,15,29304,accuracy,0.8582249974408844,9.593,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,3,15,29304,roc_auc,0.9104722672999924,9.6982,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,3,15,29304,accuracy,0.8586344559320299,9.6982,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,4,15,29304,roc_auc,0.9111710255019116,8.1208,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,4,15,29304,accuracy,0.8569966219674481,8.1208,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,5,15,29304,roc_auc,0.9085815335129384,11.5728,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,5,15,29304,accuracy,0.8525949431876344,11.5728,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,6,15,29304,roc_auc,0.9090410792694558,9.1297,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,6,15,29304,accuracy,0.8523902139420616,9.1297,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,7,15,29304,roc_auc,0.9120415953374984,11.0507,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,7,15,29304,accuracy,0.8541304125294298,11.0507,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,8,15,29304,roc_auc,0.912515012653049,9.0099,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,8,15,29304,accuracy,0.8586344559320299,9.0099,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,9,15,29304,roc_auc,0.91034350930183,9.7612,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,9,15,29304,accuracy,0.8557682464940116,9.7612,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,0,15,29304,roc_auc,0.9198543624441526,280.2755,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,0,15,29304,accuracy,0.8649810625447846,280.2755,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,1,15,29304,roc_auc,0.9172148234818212,79.2576,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,1,15,29304,accuracy,0.8649810625447846,79.2576,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,2,15,29304,roc_auc,0.9190385593654952,113.6691,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,2,15,29304,accuracy,0.8603746545193981,113.6691,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,3,15,29304,roc_auc,0.911469609371142,54.9578,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,3,15,29304,accuracy,0.8593510082915344,54.9578,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,4,15,29304,roc_auc,0.9137768640583762,172.2168,137455,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,4,15,29304,accuracy,0.8605793837649708,172.2168,137455,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,5,15,29304,roc_auc,0.9101145422402784,165.8974,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,5,15,29304,accuracy,0.8525949431876344,165.8974,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,6,15,29304,roc_auc,0.9106262358494268,97.1524,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,6,15,29304,accuracy,0.852492578564848,97.1524,137583,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,7,15,29304,roc_auc,0.9153491851293664,125.1424,137455,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,7,15,29304,accuracy,0.8611935715016891,125.1424,137455,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,8,15,29304,roc_auc,0.9151565373779804,183.8912,137455,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,8,15,29304,accuracy,0.8627290408434845,183.8912,137455,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,9,15,29304,roc_auc,0.9127858821833812,95.979,137455,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,9,15,29304,accuracy,0.8581226328180981,95.979,137455,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,0,40,29304,roc_auc,0.9161115165136592,10.5648,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,0,40,29304,accuracy,0.8626266762206981,10.5648,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,1,40,29304,roc_auc,0.9151292547266042,9.1013,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,1,40,29304,accuracy,0.8620124884839799,9.1013,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,2,40,29304,roc_auc,0.9171423287573306,9.8383,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,2,40,29304,accuracy,0.8582249974408844,9.8383,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,3,40,29304,roc_auc,0.9104722672999924,9.9811,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,3,40,29304,accuracy,0.8586344559320299,9.9811,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,4,40,29304,roc_auc,0.9111710255019116,7.7066,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,4,40,29304,accuracy,0.8569966219674481,7.7066,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,5,40,29304,roc_auc,0.9085815335129384,11.6997,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,5,40,29304,accuracy,0.8525949431876344,11.6997,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,6,40,29304,roc_auc,0.9090410792694558,9.0866,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,6,40,29304,accuracy,0.8523902139420616,9.0866,22273,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,7,40,29304,roc_auc,0.9120415953374984,11.0359,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,7,40,29304,accuracy,0.8541304125294298,11.0359,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,8,40,29304,roc_auc,0.912515012653049,9.0877,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,8,40,29304,accuracy,0.8586344559320299,9.0877,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,9,40,29304,roc_auc,0.91034350930183,9.6907,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,mlp,9,40,29304,accuracy,0.8557682464940116,9.6907,22145,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,0,40,29304,roc_auc,0.921949284429008,278.3279,128353,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,0,40,29304,accuracy,0.8675401781144436,278.3279,128353,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,1,40,29304,roc_auc,0.91646362963559,143.3489,128353,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,1,40,29304,accuracy,0.8621148531067663,143.3489,128353,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,2,40,29304,roc_auc,0.920270710669324,163.2305,128353,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,2,40,29304,accuracy,0.8629337700890573,163.2305,128353,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,3,40,29304,roc_auc,0.914052510930616,191.298,128353,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,3,40,29304,accuracy,0.8612959361244754,191.298,128353,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,4,40,29304,roc_auc,0.9135272335541156,214.0758,128225,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,4,40,29304,accuracy,0.8613983007472618,214.0758,128225,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,5,40,29304,roc_auc,0.9107736427485305,162.401,128353,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,5,40,29304,accuracy,0.8525949431876344,162.401,128353,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,6,40,29304,roc_auc,0.911167514443401,167.0436,128353,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,6,40,29304,accuracy,0.8547446002661481,167.0436,128353,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,7,40,29304,roc_auc,0.9145696150233704,151.3446,128225,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,7,40,29304,accuracy,0.8588391851776026,151.3446,128225,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,8,40,29304,roc_auc,0.9134262186740194,98.8079,128225,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,8,40,29304,accuracy,0.8598628314054663,98.8079,128225,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,9,40,29304,roc_auc,0.9125942992612156,130.2367,128225,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089
+adult,ft_transformer,9,40,29304,accuracy,0.8560753403623708,130.2367,128225,GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,f0b6089

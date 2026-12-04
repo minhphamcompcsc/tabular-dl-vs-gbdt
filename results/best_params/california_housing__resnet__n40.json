@@ -1,0 +1,12 @@
+{
+  "batch_size": 64,
+  "d_main": 256,
+  "dropout_first": 0.04697025537922084,
+  "dropout_second": 0.1,
+  "epochs": 100,
+  "hidden_factor": 1,
+  "lr": 0.0021618261203953776,
+  "n_blocks": 2,
+  "patience": 10,
+  "weight_decay": 3.3665994614803593e-06
+}

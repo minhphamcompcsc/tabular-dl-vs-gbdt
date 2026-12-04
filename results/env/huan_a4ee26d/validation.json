@@ -1,0 +1,128 @@
+{
+  "status": "PASS",
+  "commit": "a4ee26d",
+  "checks": {
+    "exact_expected_rows_and_seeds": true,
+    "no_duplicates": true,
+    "same_clean_commit": true,
+    "cpu_only": true,
+    "valid_metrics_times_and_parameter_counts": true,
+    "all_tuning_trials_complete": true,
+    "ablation_40_matches_full": true
+  },
+  "files": {
+    "baseline.csv": {
+      "rows": 200,
+      "runs": 120,
+      "hardware": [
+        "CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores)"
+      ],
+      "budgets": [
+        0
+      ]
+    },
+    "full_gbdt.csv": {
+      "rows": 200,
+      "runs": 120,
+      "hardware": [
+        "CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores)"
+      ],
+      "budgets": [
+        0,
+        40
+      ]
+    },
+    "ablation_gbdt.csv": {
+      "rows": 120,
+      "runs": 60,
+      "hardware": [
+        "CPU: Intel(R) Core(TM) Ultra 7 255HX (20 cores)"
+      ],
+      "budgets": [
+        5,
+        15,
+        40
+      ]
+    }
+  },
+  "tuning_histories": [
+    {
+      "dataset": "adult",
+      "model": "xgboost",
+      "n_trials": 40,
+      "complete": 40
+    },
+    {
+      "dataset": "adult",
+      "model": "lightgbm",
+      "n_trials": 40,
+      "complete": 40
+    },
+    {
+      "dataset": "adult",
+      "model": "catboost",
+      "n_trials": 40,
+      "complete": 40
+    },
+    {
+      "dataset": "california_housing",
+      "model": "xgboost",
+      "n_trials": 40,
+      "complete": 40
+    },
+    {
+      "dataset": "california_housing",
+      "model": "lightgbm",
+      "n_trials": 40,
+      "complete": 40
+    },
+    {
+      "dataset": "california_housing",
+      "model": "catboost",
+      "n_trials": 40,
+      "complete": 40
+    },
+    {
+      "dataset": "german_credit",
+      "model": "xgboost",
+      "n_trials": 40,
+      "complete": 40
+    },
+    {
+      "dataset": "german_credit",
+      "model": "lightgbm",
+      "n_trials": 40,
+      "complete": 40
+    },
+    {
+      "dataset": "german_credit",
+      "model": "catboost",
+      "n_trials": 40,
+      "complete": 40
+    },
+    {
+      "dataset": "adult",
+      "model": "xgboost",
+      "n_trials": 5,
+      "complete": 5
+    },
+    {
+      "dataset": "adult",
+      "model": "xgboost",
+      "n_trials": 15,
+      "complete": 15
+    },
+    {
+      "dataset": "adult",
+      "model": "catboost",
+      "n_trials": 5,
+      "complete": 5
+    },
+    {
+      "dataset": "adult",
+      "model": "catboost",
+      "n_trials": 15,
+      "complete": 15
+    }
+  ]
+}

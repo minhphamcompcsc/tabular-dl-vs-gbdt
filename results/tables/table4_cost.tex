@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{Thời gian (giây)} & \multicolumn{3}{c}{Số tham số} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Mô hình & Adult & California & German & Adult & California & German \\
+\midrule
+Linear/Logistic & 0,11 $\pm$ 0,01 & 0,00 $\pm$ 0,00 & 0,00 $\pm$ 0,00 & 109 & 9 & 62 \\
+XGBoost & 0,56 $\pm$ 0,09 & 0,27 $\pm$ 0,02 & 0,03 $\pm$ 0,02 & 12.338 & 28.231 & 1.624 \\
+LightGBM & 0,32 $\pm$ 0,03 & 0,37 $\pm$ 0,03 & 0,02 $\pm$ 0,00 & 12.372 & 36.888 & 860 \\
+CatBoost & 0,95 $\pm$ 0,06 & 0,44 $\pm$ 0,00 & 0,08 $\pm$ 0,03 & 24.507 & 110.288 & 11.538 \\
+MLP & 9,32 $\pm$ 1,05 & 7,28 $\pm$ 1,78 & 0,28 $\pm$ 0,02 & 22.273 & 9.473 & 16.257 \\
+ResNet & 11,1 $\pm$ 1,6 & 11,4 $\pm$ 5,6 & 0,78 $\pm$ 0,12 & 542.209 & 267.265 & 41.601 \\
+FT-Transformer & 169,3 $\pm$ 48,3 & 44,6 $\pm$ 8,0 & 1,00 $\pm$ 0,28 & 128.353 & 892.325 & 902.521 \\
+\bottomrule
+\end{tabular}
+\caption{Thời gian huấn luyện một lần fit (trung bình $\pm$ độ lệch chuẩn qua các seed, không gồm tuning) và số tham số (GBDT: tổng số nút của các cây). Phần cứng: Linear/Logistic, XGBoost, LightGBM, CatBoost trên CPU; MLP, ResNet, FT-Transformer trên GPU; chỉ so thời gian trong cùng phần cứng}
+\label{tab:table4_cost}
+\end{table}

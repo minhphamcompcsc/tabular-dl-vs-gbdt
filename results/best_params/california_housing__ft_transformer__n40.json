@@ -1,0 +1,14 @@
+{
+  "attention_dropout": 0.11089565018414521,
+  "attention_n_heads": 8,
+  "batch_size": 128,
+  "d_block": 256,
+  "epochs": 100,
+  "ffn_d_hidden_multiplier": 0.9113020052054419,
+  "ffn_dropout": 0.036974153754301214,
+  "lr": 2.5899641661564903e-05,
+  "n_blocks": 2,
+  "patience": 10,
+  "residual_dropout": 0.0,
+  "weight_decay": 3.9167457314854665e-05
+}
